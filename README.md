@@ -1,2 +1,2 @@
 # Obi---USSD-first-skilled-labour-marketplace
-Obi is a USSD-first marketplace connecting customers to verified skilled arti
+Obi is a USSD-first marketplace connecting customers to verified skilled
