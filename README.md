@@ -7,7 +7,7 @@ Custome
   → Picks job type + district
     → Moolreocks deposit
       → Artisan matched + notified via SMS
-        → Job completed
+        
           → Moolre Disburseme
 
 | Layer | Tool |
