@@ -1,1 +1,1 @@
-# Obi---USSD-first-skilled-labour-ma
+# Obi---USSD-first-skilled-labou
