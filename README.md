@@ -8,8 +8,7 @@ Custome
     → Moolreocks deposit
       → Artisan matched + notified via SMS
         → Job completed
-          → Moolre Disbursemen
-## Tech stack
+          → Moolre Disburseme
 
 | Layer | Tool |
 |---|---|
