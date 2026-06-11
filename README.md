@@ -1,2 +1,1 @@
-# Obi---USSD-first-skilled-labour-marketplace
-Obi
+# Obi---USSD-first-skilled-labour-marketp
