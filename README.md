@@ -1,2 +1,2 @@
 # Obi---USSD-first-skilled-labour-marketplace
-Obi is a USSD-first market
+Obi is a USSD-first ma
