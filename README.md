@@ -1,4 +1,4 @@
-# Obi
+
 
 > Trust infrastructure for Ghana's informal labour economy
 
