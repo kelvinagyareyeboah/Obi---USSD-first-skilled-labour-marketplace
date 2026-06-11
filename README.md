@@ -1,2 +1,2 @@
 # Obi---USSD-first-skilled-labour-marketplace
-Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tai
+Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpente
