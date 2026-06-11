@@ -8,7 +8,7 @@ Built for **Mool
 ## How it works
 
 ```
-Customer dials USSD
+Custome
   → Picks job type + district
     → Moolre Collections locks deposit
       → Artisan matched + notified via SMS
