@@ -2,10 +2,7 @@
 
 > Trust infrastructure for Ghana's informal labour economy
 
-Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tailors — across Ghana. the job is done, one confirmation releases the payout straight to the artisan's mobi
-Built for **M
-
-```
+Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tailors — across Ghana. the job is done, one confirmation releases the payout straight to the artisan's mo
 Custome
   → Picks job type + district
     → Moolre Collections locks deposit
