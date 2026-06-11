@@ -12,7 +12,7 @@ Custome
 
 | Layer | Tool |
 |---|---|
-| Server | Node.js + Express |
+| Server | Node
 | Database | Supabase |
 | Payments | Moolre API (Collections + Disbursements) |
 | USSD + SMS | Africa's Talking |
