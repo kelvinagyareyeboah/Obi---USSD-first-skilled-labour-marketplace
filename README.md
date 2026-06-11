@@ -2,7 +2,7 @@
 
 > Trust infrastructure for Ghana's informal labour economy
 
-Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tailors — across Ghana. No app, no internet, no smartphone required. A customer dials a code, picks a job type and district, and Moolre locks their deposit in escrow. When the job is done, one confirmation releases the payout straight to the artisan's mobile money wallet.
+Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tailors — across Ghana. the job is done, one confirmation releases the payout straight to the artisan's mobile money wallet.
 
 Built for **Moolre Star
 
