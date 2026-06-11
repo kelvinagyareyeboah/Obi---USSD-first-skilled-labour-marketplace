@@ -4,7 +4,7 @@
 
 Obi is a USSD-first marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tailors — across Ghana. the job is done, one confirmation releases the payout straight to the artisan's mo
 Custome
-  → Picks job type + district
+  → Picks job typ
     → Moolreocks deposit
       → Artisan matched + notified via SMS
         
