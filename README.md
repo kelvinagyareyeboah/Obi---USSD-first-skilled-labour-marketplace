@@ -4,10 +4,6 @@
 ng.js          # Artisan matching by district + 
 │   │   ├── ussd.js
 
-│   │   └── artisans.j
-│ 
-
-└── package.json
 ```
 
 ---
