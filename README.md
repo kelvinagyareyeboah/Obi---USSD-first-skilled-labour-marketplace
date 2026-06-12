@@ -7,7 +7,7 @@ ng.js          # Artisan matching by district +
 │   │   └── artisans.js
 │   ├── app.js
 │ 
-├── supabase_schema.sql
+├── su
 ├── .env.example
 └── package.json
 ```
