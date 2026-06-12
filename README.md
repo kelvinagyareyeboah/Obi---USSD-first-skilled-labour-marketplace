@@ -4,7 +4,7 @@ eys from the Moolre developer Talkat [africastalking.com](htt
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | At
 | `POST` | `/api/jobs/:id/compldone, fent |
-| `/:id/dispute` |
+| `/:i
 
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
