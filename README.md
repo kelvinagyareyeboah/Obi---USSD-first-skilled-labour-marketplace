@@ -1,8 +1,6 @@
 
 ## Pro
-│   │ er.js # Artisan registration + availability
-│   ├── services/
-│   │   ├── moolre.js            # Collections + Disbursements
+│   │ js            # Collections + Disbursements
 │   │   ├── africastalking.js    # SMS sending
 │   │   └── matching.js          # Artisan matching by district + 
 │   │   ├── ussd.js
