@@ -8,7 +8,7 @@ eys from the Moolre developer Talkat [africastalking.com](htt
 
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
-| rtisans/:id/availability` | Toggle artisan availability |
+| rtisans/:id/availle artisan availability |
 | `GET` | `/healt
 
 ---
