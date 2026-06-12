@@ -6,8 +6,7 @@
 
 ---
 
-## Project structure
-
+## Pro
 ```
 obi-backend/
 ├── src/
