@@ -2,9 +2,7 @@ al server with `npx ngrok http 3000` and paste the URL into your Africa's Talkin
 
 - **Supabase** — free project at [supabase.com](https://supabase.com)
 - **Moolre** — sandbox keys from the Moolre developer dashboard
-- **Africa's Talkat [africastalking.com](https://africastalking.com)
-
----
+- **Africa's Talkat [africastalking.com](https://afri
 
 ## API endpoints
 
