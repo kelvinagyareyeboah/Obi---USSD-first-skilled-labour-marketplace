@@ -1,5 +1,4 @@
-al serve
-- **Supabase** — free project at [supabase.com](https://supabase.com)
+al see project at [supabase.com](https://supabase.com)
 - **Moolre** — sandbox keys from the Moolre developer Talkat [africastalking.com](htt
 
 | Method | Endpo
