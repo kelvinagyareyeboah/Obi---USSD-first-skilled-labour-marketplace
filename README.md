@@ -1,6 +1,5 @@
 
-|---|--ica's Talking webhoo |
-| `GET` | `/api/jobs` | At
+
 | `POST` | `/api/jobs/:id/compldone, fent |
 | `/:i
 
