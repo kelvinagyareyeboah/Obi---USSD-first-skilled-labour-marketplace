@@ -6,8 +6,7 @@ ng.js          # Artisan matching by district +
 
 │   │   └── artisans.j
 │ 
-├── su
-├── .env.example
+
 └── package.json
 ```
 
