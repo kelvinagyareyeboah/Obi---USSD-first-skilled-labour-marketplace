@@ -4,7 +4,7 @@ al serve
 
 | Method | Endpo
 |---|--ica's Talking webhoo |
-| `GET` | `/api/jobs` | All jobs — for the dashboard |
+| `GET` | `/api/jobs` | Athe dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark job done, fire Moolre disbursement |
 | `POST` | `/api/jobs/:id/dispute` |ute, hold payment |
 
