@@ -1,8 +1,4 @@
 
-
-| `POST`artisan |
-| rtisans/:id/availle artisan availability |
-|
 ## Pro
 ```
 obi-backend/
