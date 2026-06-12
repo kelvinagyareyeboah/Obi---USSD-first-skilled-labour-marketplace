@@ -1,8 +1,5 @@
 
 ## Pro
-
-│ roller.js    # Full USSD menu logic
-│   │   ├── jobController.js     #sputes
 │   │ er.js # Artisan registration + availability
 │   ├── services/
 │   │   ├── moolre.js            # Collections + Disbursements
