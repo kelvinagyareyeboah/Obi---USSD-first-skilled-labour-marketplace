@@ -5,7 +5,7 @@ al see project at [supabase.com](https://supabase.com)
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | Athe dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark job done, fent |
-| `POST` | `/api/jobs/:id/dispute` |
+| `/:id/dispute` |
 
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
