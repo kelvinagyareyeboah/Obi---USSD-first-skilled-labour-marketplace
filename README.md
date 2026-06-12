@@ -1,6 +1,4 @@
 
-| Layer | Tool |
-ode
 | Databasebase |
 | Payments | Moolre API (Collections + Disbursements) |
 | USSD + SMS | Afric
