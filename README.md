@@ -1,6 +1,6 @@
 eys from the Moolre developer Talkat [africastalking.com](htt
 
-| Method | Endpo
+| 
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | Athe dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark job done, fent |
