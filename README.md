@@ -3,8 +3,7 @@
 
 ## Dispute resolution
 
-If a customer refuses to release payment after a job is completed, the artisan can flag the job. Payment is held and a manual review is triggered within 48 hours. If no response from either party within 48 hours of job completion, the payment auto-releases to the artisan.
-
+If a customer refuses to release payment after a job is completed, the artisan can flag the job. Payment is held and a manual review is triggered within 48 hours. If no response from either party within 48 hours of job completion, the payment auto-release
 ---
 
 ## The bigger vision
