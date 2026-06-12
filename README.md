@@ -1,8 +1,7 @@
 al server with `npx ngrok http 3000` and paste the URL into your Africa's Talking USSD web
 
 - **Supabase** — free project at [supabase.com](https://supabase.com)
-- **Moolre** — sandbox keys from the Moolre developer dashboard
-- **Africa's Talkat [africastalking.com](https://afri
+- **Moolre** — sandbox keys from the Moolre developer Talkat [africastalking.com](https://afri
 
 ## API endpoints
 
