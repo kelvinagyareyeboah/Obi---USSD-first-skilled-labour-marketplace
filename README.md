@@ -1,11 +1,6 @@
 
 ---
 
-## Dispute resolution
-
-If a customer refuses to release payment after a job is completed, the artisan can flag the job. Payment is held and a manual review is triggered within 48 hours. If no response from either party within 48 hours of job completion, the payment auto-release
----
-
 ## The bigger vision
 
 Every transaction on Obi builds a payment history for artisans who have never had a bank account. Over time that history becomes a credit score — onboarding the informal economy into financial identity, one job at a time.
