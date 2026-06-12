@@ -4,8 +4,7 @@ al server with `npx ngrok http 3000` and paste the URL into your Africa's Talkin
 - **Moolre** — sandbox keys from the Moolre developer Talkat [africastalking.com](htt
 
 | Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/ussd` | Africa's Talking webhoo |
+|---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | All jobs — for the dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark job done, fire Moolre disbursement |
 | `POST` | `/api/jobs/:id/dispute` | Raise a dispute, hold payment |
