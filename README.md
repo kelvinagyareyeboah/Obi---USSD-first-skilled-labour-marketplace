@@ -1,5 +1,4 @@
-(https://supabase.com)
-- **Moolre** — sandbox keys from the Moolre developer Talkat [africastalking.com](htt
+eys from the Moolre developer Talkat [africastalking.com](htt
 
 | Method | Endpo
 |---|--ica's Talking webhoo |
