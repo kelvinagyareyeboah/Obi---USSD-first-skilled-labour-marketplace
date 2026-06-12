@@ -2,7 +2,7 @@
 | Layer | Tool |
 |---|---|
 | Server | Node
-| Database | Supabase |
+| Databasebase |
 | Payments | Moolre API (Collections + Disbursements) |
 | USSD + SMS | Afric
 
