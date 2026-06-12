@@ -1,10 +1,7 @@
 
 ## Pro
 
-│   │   ├── env.js           # Environment variables
-│   │   └── supabase.js      # Supabase client
-│   ├── controllers/
-│   │   ├── ussdController.js    # Full USSD menu logic
+│ roller.js    # Full USSD menu logic
 │   │   ├── jobController.js     # Job completion + disputes
 │   │ er.js # Artisan registration + availability
 │   ├── services/
