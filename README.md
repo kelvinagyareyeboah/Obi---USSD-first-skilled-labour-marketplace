@@ -3,9 +3,7 @@
 2. Copy `.env.example` to `.env` and fill in your keys
 3. Paste `supabase_schema.sql` into your Supabase SQL editor and run it
 4. Run `npm run dev` — server starts on port 3000
-5. Expose your local server with `npx ngrok http 3000` and paste the URL into your Africa's Talking USSD webhook
-
-### Keys you need
+5. Expose your local server with `npx ngrok http 3000` and paste the URL into your Africa's Talking USSD web
 
 - **Supabase** — free project at [supabase.com](https://supabase.com)
 - **Moolre** — sandbox keys from the Moolre developer dashboard
