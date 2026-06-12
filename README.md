@@ -3,7 +3,7 @@
 │   │ js            # Collections + Disbursements
 ng.js          # Artisan matching by district + 
 │   │   ├── ussd.js
-│   │   ├── jobs.js
+
 │   │   └── artisans.js
 │   ├── app.js
 │ 
