@@ -6,7 +6,7 @@
 │   ├── controllers/
 │   │   ├── ussdController.js    # Full USSD menu logic
 │   │   ├── jobController.js     # Job completion + disputes
-│   │   └── artisanController.js # Artisan registration + availability
+│   │ er.js # Artisan registration + availability
 │   ├── services/
 │   │   ├── moolre.js            # Collections + Disbursements
 │   │   ├── africastalking.js    # SMS sending
