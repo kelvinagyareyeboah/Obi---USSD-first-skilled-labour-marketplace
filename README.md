@@ -1,5 +1,4 @@
-asebase |
-| Payments | Moolre API (Collections + Disbursements) |
+lre API (Collections + Disbursements) |
 | USSD + SMS | Afric
 
 1. Clone the repo and run `npm install`
