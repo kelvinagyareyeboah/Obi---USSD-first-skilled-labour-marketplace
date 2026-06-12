@@ -1,10 +1,6 @@
 
 
-| `POST` | `/api/jobs/:id/compldone, fent |
-| `/:i
-
-| `GET` | `/api/artisans` | List artisans — filter by district or job type |
-| `POST` | `/api/artisans` | Register a new artisan |
+| `POST`artisan |
 | rtisans/:id/availle artisan availability |
 | `GET` | `/healt
 
