@@ -3,7 +3,7 @@ eys from the Moolre developer Talkat [africastalking.com](htt
 | 
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | Athe dashboard |
-| `POST` | `/api/jobs/:id/complete` | Mark job done, fent |
+| `POST` | `/api/jobs/:id/compldone, fent |
 | `/:id/dispute` |
 
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
