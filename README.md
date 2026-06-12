@@ -4,8 +4,7 @@
 │   ├── services/
 │   │   ├── moolre.js            # Collections + Disbursements
 │   │   ├── africastalking.js    # SMS sending
-│   │   └── matching.js          # Artisan matching by district + job type
-│   ├── routes/
+│   │   └── matching.js          # Artisan matching by district + 
 │   │   ├── ussd.js
 │   │   ├── jobs.js
 │   │   └── artisans.js
