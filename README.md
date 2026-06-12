@@ -2,7 +2,7 @@ al serve
 - **Supabase** — free project at [supabase.com](https://supabase.com)
 - **Moolre** — sandbox keys from the Moolre developer Talkat [africastalking.com](htt
 
-| Method | Endpoint | Description |
+| Method | Endpo
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | All jobs — for the dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark job done, fire Moolre disbursement |
