@@ -1,8 +1,7 @@
 
 ## Pro
 │   │ js            # Collections + Disbursements
-│   │   ├── africastalking.js    # SMS sending
-│   │   └── matching.js          # Artisan matching by district + 
+ng.js          # Artisan matching by district + 
 │   │   ├── ussd.js
 │   │   ├── jobs.js
 │   │   └── artisans.js
