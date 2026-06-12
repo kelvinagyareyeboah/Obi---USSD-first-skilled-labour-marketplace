@@ -1,9 +1,4 @@
 
-## Pro
-│   │ js            # Collections + Disbursements
-ng.js          # Artisan matching by district 
-```
-
 ---
 
 ## Dispute resolution
