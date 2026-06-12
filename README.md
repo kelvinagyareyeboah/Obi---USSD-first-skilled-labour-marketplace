@@ -4,11 +4,7 @@
 | Server | Node
 | Database | Supabase |
 | Payments | Moolre API (Collections + Disbursements) |
-| USSD + SMS | Africa's Talking |
-
----
-
-## Setup
+| USSD + SMS | Afric
 
 1. Clone the repo and run `npm install`
 2. Copy `.env.example` to `.env` and fill in your keys
