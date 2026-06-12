@@ -1,9 +1,6 @@
 
 ## Pro
-```
-obi-backend/
-├── src/
-│   ├── config/
+
 │   │   ├── env.js           # Environment variables
 │   │   └── supabase.js      # Supabase client
 │   ├── controllers/
