@@ -1,5 +1,4 @@
-
-| Databasebase |
+asebase |
 | Payments | Moolre API (Collections + Disbursements) |
 | USSD + SMS | Afric
 
