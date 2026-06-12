@@ -1,9 +1,7 @@
 
 ## Pro
 │   │ js            # Collections + Disbursements
-ng.js          # Artisan matching by district + 
-│   │   ├── ussd.js
-
+ng.js          # Artisan matching by district 
 ```
 
 ---
