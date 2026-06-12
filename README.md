@@ -2,10 +2,7 @@
 
 | `POST`artisan |
 | rtisans/:id/availle artisan availability |
-| `GET` | `/healt
-
----
-
+|
 ## Pro
 ```
 obi-backend/
