@@ -1,5 +1,4 @@
-st marketplace connecting customers to verified skilled artisans — plumbers, electricians, carpenters, tailors — across Ghana. the job is done, one confirmation releases the payout straight to the artisan's mo
-Cu → Mopo
+
 | Layer | Tool |
 |---|---|
 | Server | Node
