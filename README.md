@@ -6,7 +6,8 @@ al serve
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | All jobs — for the dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark job done, fire Moolre disbursement |
-| `POST` | `/api/jobs/:id/dispute` | Raise a dispute, hold payment |
+| `POST` | `/api/jobs/:id/dispute` |ute, hold payment |
+
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
 | `PATCH` | `/api/artisans/:id/availability` | Toggle artisan availability |
