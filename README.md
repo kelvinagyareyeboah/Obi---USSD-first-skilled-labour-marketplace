@@ -4,7 +4,7 @@ al see project at [supabase.com](https://supabase.com)
 | Method | Endpo
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | Athe dashboard |
-| `POST` | `/api/jobs/:id/complete` | Mark job done, fire Moolre disbursement |
+| `POST` | `/api/jobs/:id/complete` | Mark job done, fent |
 | `POST` | `/api/jobs/:id/dispute` |
 
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
