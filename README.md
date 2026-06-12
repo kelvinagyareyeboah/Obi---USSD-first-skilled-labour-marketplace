@@ -4,8 +4,7 @@
 ng.js          # Artisan matching by district + 
 │   │   ├── ussd.js
 
-│   │   └── artisans.js
-│   ├── app.js
+│   │   └── artisans.j
 │ 
 ├── su
 ├── .env.example
