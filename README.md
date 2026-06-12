@@ -1,6 +1,4 @@
-eys from the Moolre developer Talkat [africastalking.com](htt
 
-| 
 |---|--ica's Talking webhoo |
 | `GET` | `/api/jobs` | At
 | `POST` | `/api/jobs/:id/compldone, fent |
