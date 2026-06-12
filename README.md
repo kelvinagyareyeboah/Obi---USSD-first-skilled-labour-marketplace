@@ -2,7 +2,7 @@
 ## Pro
 
 │ roller.js    # Full USSD menu logic
-│   │   ├── jobController.js     # Job completion + disputes
+│   │   ├── jobController.js     #sputes
 │   │ er.js # Artisan registration + availability
 │   ├── services/
 │   │   ├── moolre.js            # Collections + Disbursements
