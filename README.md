@@ -2,9 +2,7 @@
 **4. Start the server**
 ```bash
 npm run dev
-# Server starts on port 3000
-```
-
+# Server starts on po
 **5. Expose for USSD testing**
 ```bash
 npx ngrok http 3000
