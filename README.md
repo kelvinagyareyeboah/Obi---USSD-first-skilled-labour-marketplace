@@ -1,11 +1,7 @@
 
  |
 |---|---|---|
-📱 | **Africa's Talking** | USSD + SMS |
-
----
-
-## 🚀 Setup
+📱 | **Africa's Talking** | 
 
 **1**
 ```bash
