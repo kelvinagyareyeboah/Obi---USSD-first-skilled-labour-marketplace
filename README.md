@@ -1,5 +1,4 @@
-github.com/your-team/obi-backend
-cd obi-b
+
 **2. Configure environment**
 ```bash
 cp .env.example .env
