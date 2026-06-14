@@ -1,10 +1,7 @@
 
  |
 |---|---|---|
-🖥 | **Express** | REST API server |
-| 🗄 | **Supabase** | Database + auth |
-| 💳 | **Moolre** | Collections + Disbursements |
-| 📱 | **Africa's Talking** | USSD + SMS |
+📱 | **Africa's Talking** | USSD + SMS |
 
 ---
 
