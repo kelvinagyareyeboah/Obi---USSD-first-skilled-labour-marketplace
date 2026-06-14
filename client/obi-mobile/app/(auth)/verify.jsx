@@ -6,6 +6,7 @@ import { useState, useRef } from "react";
 export default function Verify() {
     const router = useRouter();
     const [otp, setOtp] = useState(["", "", "", ""]);
+    const [isSubmitting, setIsSubmitting] = useState(false);
     const inputs = useRef([]);
 
     const handleChangeText = (text, index) => {
@@ -13,30 +14,30 @@ export default function Verify() {
         newOtp[index] = text;
         setOtp(newOtp);
 
-        // Move to next input if text is entered
         if (text && index < 3) {
             inputs.current[index + 1].focus();
         }
     };
 
     const handleKeyPress = (e, index) => {
-        // Move to previous input on backspace if current field is empty
         if (e.nativeEvent.key === "Backspace" && !otp[index] && index > 0) {
             inputs.current[index - 1].focus();
         }
     };
 
     const handleVerify = () => {
-        // 1. Join array strings to get the raw 4-digit code value
-        const verificationCode = otp.join("");
+        if (isSubmitting) return;
 
+        const verificationCode = otp.join("");
         if (verificationCode.length < 4) {
             alert("Please fill out all digits of the verification code.");
             return;
         }
 
-        // 2. Clear route stack and transition directly to the customer dashboard layout
-        router.push("/(customer)/home");
+        setIsSubmitting(true);
+
+        // Force replace clear out to customer tree
+        router.replace("/(customer)/home");
     };
 
     return (
@@ -54,7 +55,7 @@ export default function Verify() {
                 borderBottomColor: "#f1f5f9",
                 backgroundColor: "#fbfbfb"
             }}>
-                <TouchableOpacity onPress={() => router.back()} style={{ padding: 4 }}>
+                <TouchableOpacity onPress={() => router.back()} style={{ padding: 4 }} disabled={isSubmitting}>
                     <Ionicons name="arrow-back" size={24} color="#1B3A6B" />
                 </TouchableOpacity>
                 <View style={{ flex: 1, alignItems: "center", marginRight: 24 }}>
@@ -64,8 +65,6 @@ export default function Verify() {
 
             {/* MAIN CONTAINER */}
             <View style={{ flex: 1, paddingHorizontal: 24, justifyContent: "center", alignItems: "center", bottom: 40 }}>
-
-                {/* Title and Subtitle */}
                 <Text style={{ fontSize: 28, fontWeight: "800", color: "#111", marginBottom: 12, textAlign: "center" }}>
                     Verify Your Number
                 </Text>
@@ -85,13 +84,14 @@ export default function Verify() {
                             keyboardType="number-pad"
                             maxLength={1}
                             selectTextOnFocus
+                            editable={!isSubmitting}
                             style={{
                                 width: 64,
                                 height: 74,
                                 borderWidth: 1.5,
                                 borderColor: digit ? "#1B3A6B" : "#cbd5e1",
                                 borderRadius: 16,
-                                backgroundColor: "white",
+                                backgroundColor: isSubmitting ? "#f1f5f9" : "white",
                                 fontSize: 24,
                                 fontWeight: "700",
                                 color: "#111",
@@ -106,28 +106,29 @@ export default function Verify() {
                     ))}
                 </View>
 
-                {/* Resend Timer Text */}
                 <Text style={{ fontSize: 14, color: "#475569", fontWeight: "600", marginBottom: 40 }}>
                     Resend code in <Text style={{ color: "#0A2564", fontWeight: "700" }}>00:44</Text>
                 </Text>
 
-                {/* Verify Button */}
                 <TouchableOpacity
                     onPress={handleVerify}
+                    disabled={isSubmitting}
                     style={{
                         flexDirection: "row",
                         alignItems: "center",
                         justifyContent: "center",
                         gap: 8,
-                        backgroundColor: "#0A2564",
+                        backgroundColor: isSubmitting ? "#64748b" : "#0A2564",
                         borderRadius: 14,
                         width: "100%",
                         paddingVertical: 18,
                         marginBottom: 16
                     }}
                 >
-                    <Text style={{ color: "white", fontSize: 16, fontWeight: "700" }}>Verify & Continue</Text>
-                    <Ionicons name="arrow-forward" size={16} color="white" />
+                    <Text style={{ color: "white", fontSize: 16, fontWeight: "700" }}>
+                        {isSubmitting ? "Processing..." : "Verify & Continue"}
+                    </Text>
+                    {!isSubmitting && <Ionicons name="arrow-forward" size={16} color="white" />}
                 </TouchableOpacity>
 
                 {/* Secure Badge */}
@@ -147,7 +148,6 @@ export default function Verify() {
                         Secure Verification via OBI Systems
                     </Text>
                 </View>
-
             </View>
         </View>
     );
