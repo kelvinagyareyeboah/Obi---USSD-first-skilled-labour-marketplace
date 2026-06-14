@@ -1,5 +1,4 @@
-mted         →  Moolre Disbursements firesuired between strangers. The money moves only when both
-## 🛠 Tech stack
+
  |
 |---|---|---|
 | 🖥 | **Express** | REST API server |
