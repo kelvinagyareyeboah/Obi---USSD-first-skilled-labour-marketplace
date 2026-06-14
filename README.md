@@ -1,8 +1,5 @@
 mg srshiekials USS  Moolre CollectArtisan matched       →  SMS alert via Africa's Talking
-04 ✅  Job completed         →  Moolre Disbursements firesuired between strangers. The money moves only when both sides confirm.
-
----
-
+04 ✅  Job completed         →  Moolre Disbursements firesuired between strangers. The money moves only when both
 ## 🛠 Tech stack
 
 | | Tool | Role |
