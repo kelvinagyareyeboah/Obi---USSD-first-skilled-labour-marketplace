@@ -4,8 +4,7 @@ mg srshields.io/badge/Moolre-API-1D9E75?style=flat-square"/>
 
 ```
 01 📲  Customer dials USSD   →  picks job type + district
-02 🔒  Deposit locked        →  Moolre Collections (escrow)
-03 💬  Artisan matched       →  SMS alert via Africa's Talking
+02 🔒  Deposit locked        →  Moolre CollectArtisan matched       →  SMS alert via Africa's Talking
 04 ✅  Job completed         →  Moolre Disbursements fires payout
 ```
 
