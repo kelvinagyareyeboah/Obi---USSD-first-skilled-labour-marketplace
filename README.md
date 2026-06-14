@@ -8,7 +8,7 @@
 | `POST` | `/ussd` | Africa's Talking webhook — full USSD flow |
 | `GET` | `/api/jobs` | All jobs — for the dashboard |
 | `POST` | `/api/jobs/:id/complete` | Mark done, fire Moolre disbursement |
-| `POST` | `/api/jobs/:id/dispute` | Raise a dispute, hold payment |
+s/:id/dispute` | Raise a dispute, hold payment |
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
 | `PATCH` | `/api/artisans/:id/availability` | Toggle artisan availability |
