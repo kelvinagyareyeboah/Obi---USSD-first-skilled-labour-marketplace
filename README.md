@@ -6,8 +6,7 @@
 <br/>
 
 <div align="center">
-  <h1>🔧 Obi</h1>
-  <p><strong>Trust infrastructure for Ghana's informal labour economy</strong></p>
+  strong>Trust infrastructure for Ghana's informal labour economy</strong></p>
   <p><em>No app. No internet. No smartphone required.</em></p>
 </div>
 
