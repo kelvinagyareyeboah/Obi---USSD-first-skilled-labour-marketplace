@@ -1,9 +1,5 @@
 mg srshields.io/badge/Moolre-API-1D9E75?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Africa's%20Talking-USSD%20%2B%20S=flat-square"/>
- ="center">
-
-
----
+  <img src="https://img.shields.io/badge/Africa's%20Talking-USSD%20%2B%20S=flat-squa
 
 A USSD-first marketplace where any Ghanaian can hire a verified skilled artisan and pay securely. Moolre locks the deposit in escrow. The artisan shows up. Job done — payout fires instantly to their MoMo wallet.
 
