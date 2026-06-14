@@ -1,8 +1,4 @@
 
-# Server starts on po
-**5. Expose for USSD testing**
-```bash
-npx ngrok http 3000
 # Paste the ngrok URL into your Africa's Talking USSD webhook
 ```
 
