@@ -2,8 +2,7 @@
 # Paste the ngrok URL into your Africa's Talking USSD webhook
 ```
 
-### Keys you need
-
+### Keys
 - 🟢 **Supabasect at [suttps:/se.com)
 - 🟢 **Moolre** — sandbox keys from the Moolre developer dashboard
 - 🟢 **Africa's Talking** — free sandbox at [africastalking.com](https://africastalking.com)
