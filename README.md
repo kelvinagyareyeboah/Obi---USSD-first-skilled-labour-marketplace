@@ -1,5 +1,5 @@
 
-# Paste the ngrok URL into your Africa's Talking U
+# Paste the ngrok URL into your Afric
 ### Keys
 - 🟢 **Supabasect at [suttps:/se.com)
 - 🟢 **Moolre** — sandbox keys from the Moolre developer dashboard
