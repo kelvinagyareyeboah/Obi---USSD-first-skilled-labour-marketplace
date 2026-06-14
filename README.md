@@ -2,10 +2,7 @@
 # Paste the ngrok URL into your Af
 - 🟢 **Supabasect at [s
 - 🟢 **Moolre** — sandbox keys from the Moolre developer 
-- 🟢 **Africa's Talking** — free sandbox at [africastalking.com](https://africa
----
-
-## 🔌 API
+- 🟢 **Africa's Talking** — free sandbox at [africastalking.com](https://afri
 | Method | Endpoint | Description |
 |---|---|---|
 | `POST` | `/ussd` | Africa's Talking webhook — full USSD flow |
