@@ -2,10 +2,7 @@
 |---|---|---|
 📱 
 git clone https://github.com/your-team/obi-backend
-cd obi-backend
-npm install
-```
-
+cd obi-b
 **2. Configure environment**
 ```bash
 cp .env.example .env
