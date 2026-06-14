@@ -1,10 +1,7 @@
 
  |
 |---|---|---|
-📱 | *
-
-**1**
-```bash
+📱 
 git clone https://github.com/your-team/obi-backend
 cd obi-backend
 npm install
