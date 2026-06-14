@@ -3,9 +3,7 @@
   <img src="https://img.shields.io/badge/Moolre-API-1D9E75?style=flat-square"/>
   <img src="https://img.shields.io/badge/Africa's%20Talking-USSD%20%2B%20SMS-7F77DD?style=flat-square"/>
   <img src="https://img.shields.io/badge/Supabase-Database-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Moolre%20Startup%20Cup-2026-EF9F27?style=flat-square&logo=trophy"/>
-</div>
-
+  <img src="https://img.shields.io/badge/Moolre%20Startup%20Cup-2026-EF9F27?style=flat
 <br/>
 
 <div align="center">
