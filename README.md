@@ -2,9 +2,7 @@
   <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Moolre-API-1D9E75?style=flat-square"/>
   <img src="https://img.shields.io/badge/Africa's%20Talking-USSD%20%2B%20SMS-7F77DD?style=flat-square"/>
-  <img/badge/Moolre%20Startup%20Cup-2026-EF9F27?style=flat
-<br/>
-
+  <img/badge/Moolre%20Startup%20Cup-2026-E
 <div align="center">
   strong>Trust infrastructure for Ghana's informal labour economy</strong></p>
   <p><em>No app. No internet. No smartphone required.</em></p>
