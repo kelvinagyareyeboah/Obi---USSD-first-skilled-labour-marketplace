@@ -1,7 +1,5 @@
 
 ```bash
-cp .env.example .en
-
 **3. Set up the database**
 
 Paste `supabase_schema.sql` into your Supabase SQL editor and run it.
