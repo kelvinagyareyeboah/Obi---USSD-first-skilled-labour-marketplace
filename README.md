@@ -1,9 +1,6 @@
 mg srshields.io/badge/Moolre-API-1D9E75?stmg src="https://img.shields.io/badge/Africa's%20Talking-USSD%20%2
 ## ⚡ How it workials USS  Moolre CollectArtisan matched       →  SMS alert via Africa's Talking
-04 ✅  Job completed         →  Moolre Disbursements fires payout
-```
-
-No trust required between strangers. The money moves only when both sides confirm.
+04 ✅  Job completed         →  Moolre Disbursements firesuired between strangers. The money moves only when both sides confirm.
 
 ---
 
