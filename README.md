@@ -1,8 +1,7 @@
 mg srshiekials USS  Moolre CollectArtisan matched       →  SMS alert via Africa's Talking
 04 ✅  Job completed         →  Moolre Disbursements firesuired between strangers. The money moves only when both
 ## 🛠 Tech stack
-
-| | Tool | Role |
+ |
 |---|---|---|
 | 🖥 | **Express** | REST API server |
 | 🗄 | **Supabase** | Database + auth |
