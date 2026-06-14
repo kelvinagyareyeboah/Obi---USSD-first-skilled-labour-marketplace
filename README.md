@@ -6,7 +6,7 @@
 | Method | Endpoint | Description |
 |---|---|---|
 | `POST` | `/ussd` | Africa's Talking webhook — full USSD flow |
-| `GET` | `/api/jobs` | All jobs — for the dashboard |
+| `GET` | `/api/jobs` | All jobs oard |
 | `POST` | `/api/jobs/:id/complete` | Mark done, fire Moolre disbursement |
 s/:id/dispute` | Raise a dispute, hold payment |
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
