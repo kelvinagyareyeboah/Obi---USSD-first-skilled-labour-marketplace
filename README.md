@@ -5,8 +5,7 @@
 - 🟢 **Africa's Talking** — free sandbox at [africastalking.com](https://africa
 ---
 
-## 🔌 API endpoints
-
+## 🔌 API
 | Method | Endpoint | Description |
 |---|---|---|
 | `POST` | `/ussd` | Africa's Talking webhook — full USSD flow |
