@@ -1,5 +1,4 @@
-
-**2. Configure environment**
+t**
 ```bash
 cp .env.example .env
 # Fill in your Supabase, Moolre, and Africa's Talking keys
