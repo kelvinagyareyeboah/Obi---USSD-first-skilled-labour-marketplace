@@ -1,6 +1,4 @@
 
-Paste `supabase_schema.sql` into your Supabase SQL editor and run it.
-
 **4. Start the server**
 ```bash
 npm run dev
