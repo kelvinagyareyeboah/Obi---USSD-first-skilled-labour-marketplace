@@ -1,7 +1,5 @@
 
-# Paste the ngrok URL into your Africa's Talking USSD webhook
-```
-
+# Paste the ngrok URL into your Africa's Talking U
 ### Keys
 - 🟢 **Supabasect at [suttps:/se.com)
 - 🟢 **Moolre** — sandbox keys from the Moolre developer dashboard
