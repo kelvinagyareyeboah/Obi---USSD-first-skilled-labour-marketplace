@@ -1,8 +1,6 @@
 
 ```bash
-cp .env.example .env
-# Fill in your Supabase, Moolre, and Africa's Talking keys
-```
+cp .env.example .en
 
 **3. Set up the database**
 
