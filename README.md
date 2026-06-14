@@ -1,4 +1,4 @@
-<div align="center">
+nter">
   <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Moolre-API-1D9E75?style=flat-square"/>
   <img src="https://img.shields.io/badge/Africa's%20Talking-USSD%20%2B%20S=flat-square"/>
