@@ -1,7 +1,4 @@
 
-**4. Start the server**
-```bash
-npm run dev
 # Server starts on po
 **5. Expose for USSD testing**
 ```bash
