@@ -1,6 +1,6 @@
 
 # Paste the ngrok URL into your Af
-- 🟢 **Supabasect at [suttps:/se.com)
+- 🟢 **Supabasect at [s
 - 🟢 **Moolre** — sandbox keys from the Moolre developer 
 - 🟢 **Africa's Talking** — free sandbox at [africastalking.com](https://africa
 ---
