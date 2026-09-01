@@ -1,5 +1,4 @@
-    # ││   │   ├── jobs.js
-│   │   └─
+
 │   └─├── .env.example
 └── package.json
 ```
