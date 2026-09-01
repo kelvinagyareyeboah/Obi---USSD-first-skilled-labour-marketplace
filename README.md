@@ -1,4 +1,4 @@
-dispute, hold pay| List artisans — filter by district or job type |
+sans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
 | `PATCH` | `/api/artisans/:id/availability
 ├── src/
