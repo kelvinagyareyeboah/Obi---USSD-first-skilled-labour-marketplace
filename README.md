@@ -1,5 +1,4 @@
 
-# Paste the
 - 🟢 **Moolre** — sandbox keys from t
 - 🟢 **Africa's Talking** —ing.com](https://afri
 | Method | Endpoint | Description |
