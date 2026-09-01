@@ -5,7 +5,7 @@ s/:id/dispute` | Raise a dispute, hold payment |
 | `GET` | `/api/artisans` | List artisans — filter by district or job type |
 | `POST` | `/api/artisans` | Register a new artisan |
 | `PATCH` | `/api/artisans/:id/availability` | Toggle artisan availability |
-| `GET` | `/health` | Health check |
+| `GET` | `/h |
 
 ---
 
