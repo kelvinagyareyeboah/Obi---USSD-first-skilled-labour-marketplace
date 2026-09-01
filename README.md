@@ -1,5 +1,4 @@
-isan |:id/availability
-├── src/
+
 │   ├── config/
 │   │   ├── e variable.js             # Supabase client
 │   ├── controllers/
