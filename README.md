@@ -1,5 +1,4 @@
-
-- 🟢 **Moolre** — sandbox keys from t
+dbox keys from t
 - 🟢 **Africa's Talking** —ing.com](https://afri
 | Method | Endpoint | Description |
 |---|---|---|
