@@ -1,4 +1,4 @@
-    # Registration + availability
+    # Registration + availa
 │   ├── services/
 │   │   ├── moolre.js               # Collect
 │   │   ├── africastalking.js       # ││   │   ├── jobs.js
