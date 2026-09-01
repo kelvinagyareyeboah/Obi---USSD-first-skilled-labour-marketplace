@@ -1,4 +1,4 @@
-escription |
+
 |---|---|---|
 | `POST` | `/ussd` | Africa's Talking webhook — full | `POST` | `/api/jobs/:id/complete` | Mark done, fire Moolre disbursement |
 s/:id/dispute` | Raise a dispute, hold payment |
