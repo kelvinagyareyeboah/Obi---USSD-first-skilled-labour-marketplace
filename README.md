@@ -2,7 +2,7 @@
 │   │   ├── ussdCont        # Job completion + disputes
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
-│   │   ├── moolre.js               # Collections + Disbursements
+│   │   ├── moolre.js               # Collect
 │   │   ├── africastalking.js       # SMS sending
 │   │   └── matching.js             # Match artisan by district + job type
 │   ├── routes/
