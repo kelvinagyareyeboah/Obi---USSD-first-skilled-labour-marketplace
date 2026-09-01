@@ -1,5 +1,4 @@
-    # Registration + availa
-│   ├── services/
+    # Registration +
 │   │   ├── moolre.js               # Collect
 │   │   ├── africastalking.js       # ││   │   ├── jobs.js
 │   │   └── artisans.js
