@@ -1,4 +1,4 @@
- # Job completion + disputes
+
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
 │   │   ├── moolre.js               # Collect
