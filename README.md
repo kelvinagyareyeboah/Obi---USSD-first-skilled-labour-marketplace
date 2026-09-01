@@ -9,9 +9,7 @@
 │   │   ├── jobs.js
 │   │   └── artisans.js
 │   ├── app.js
-│   └── server.js
-├── supabase_schema.sql
-├── .env.example
+│   └─├── .env.example
 └── package.json
 ```
 
