@@ -1,4 +1,4 @@
-on, either party can raise a dispute. Payment is held and reviewed manually within 48 hours. If no response from either side within 48 hours of job completion, payment auto-releases to the 
+on, either party can raise a dispute. Payviewed manually within 48 hours. If no response from either side within 48 hours of job completion, payment auto-releases to the 
 
 ## 🌍 The big
 **Ghana first. 
