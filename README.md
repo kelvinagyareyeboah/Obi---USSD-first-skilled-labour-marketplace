@@ -1,5 +1,4 @@
-
-│   │   ├── ussdCont        # Job completion + disputes
+ # Job completion + disputes
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
 │   │   ├── moolre.js               # Collect
