@@ -1,6 +1,4 @@
-    # Registration +
-│   │   ├── moolre.js               # Collect
-│   │   ├── africastalking.js       # ││   │   ├── jobs.js
+    # ││   │   ├── jobs.js
 │   │   └─
 │   └─├── .env.example
 └── package.json
