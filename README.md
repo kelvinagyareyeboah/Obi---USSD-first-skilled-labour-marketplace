@@ -1,5 +1,4 @@
-isan |
-| `PATCH` | `/api/artisans/:id/availability
+isan |:id/availability
 ├── src/
 │   ├── config/
 │   │   ├── e variable.js             # Supabase client
