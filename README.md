@@ -1,7 +1,6 @@
 s             # Supabase client
 │   ├── controllers/
-│   │   ├── ussdController.js       # Full USSD menu logic ← start here
-│   │   ├── jobController.js        # Job completion + disputes
+│   │   ├── ussdCont        # Job completion + disputes
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
 │   │   ├── moolre.js               # Collections + Disbursements
