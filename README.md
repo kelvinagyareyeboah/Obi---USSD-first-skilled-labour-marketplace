@@ -4,10 +4,6 @@ s/:id/dispute` | Raise a dispute, hold payment |
 | `POST` | `/api/artisans` | Register a new artisan |
 | `PATCH` | `/api/artisans/:id/availability` | Toggle artisan avai
 
----
-
-## 📁 Project structure
-
 ```
 obi-backend/
 ├── src/
