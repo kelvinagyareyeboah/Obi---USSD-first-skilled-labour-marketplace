@@ -1,5 +1,4 @@
-
-│   │   └── artisanController.js    # Registration + availability
+    # Registration + availability
 │   ├── services/
 │   │   ├── moolre.js               # Collect
 │   │   ├── africastalking.js       # ││   │   ├── jobs.js
