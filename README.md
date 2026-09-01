@@ -6,7 +6,7 @@ s/:id/dispute` | Raise a dispute, hold payment |
 obi-backend/
 ├── src/
 │   ├── config/
-│   │   ├── env.js                  # Environment variables
+│   │   ├── e variables
 │   │   └── supabase.js             # Supabase client
 │   ├── controllers/
 │   │   ├── ussdController.js       # Full USSD menu logic ← start here
