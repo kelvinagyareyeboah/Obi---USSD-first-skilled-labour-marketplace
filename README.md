@@ -1,8 +1,5 @@
 
 │   └─├── .env.example
-└── package.json
-```
-
 ---
 
 ## 🛡 Dispute resolution
