@@ -3,8 +3,7 @@
 | `PATCH` | `/api/artisans/:id/availability
 ├── src/
 │   ├── config/
-│   │   ├── e variables
-│   │   └── supabase.js             # Supabase client
+│   │   ├── e variable.js             # Supabase client
 │   ├── controllers/
 │   │   ├── ussdController.js       # Full USSD menu logic ← start here
 │   │   ├── jobController.js        # Job completion + disputes
