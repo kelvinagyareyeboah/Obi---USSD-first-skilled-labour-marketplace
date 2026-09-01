@@ -3,7 +3,7 @@ on, either party can raise a dispute. Payment is held and reviewed manually with
 ---
 
 ## 🌍 The big
-**Ghana first. West Africa next.**
+**Ghana first. 
 
 ---
 
