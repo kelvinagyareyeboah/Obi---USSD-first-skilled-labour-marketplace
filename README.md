@@ -1,4 +1,4 @@
 er party can raise a dispute. Payviewed manually within 48 hours. If no response from either side within 48 hours of job completion, payment auto-relea
 ---
 <di
-  <sub>Built for Moolre Startup Cup 2026 &nbsp;·&nbsp; Ghana'seconomy deserves trust infrastructur
+  <sub>Built for Moolre Startup Cup 2026 &nbsp;·&nbsp; Ghana'seconomy deserves trus
