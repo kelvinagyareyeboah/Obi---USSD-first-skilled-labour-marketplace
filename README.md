@@ -2,9 +2,7 @@
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
 │   │   ├── moolre.js               # Collect
-│   │   ├── africastalking.js       # SMS sending
-│   │   └── matching.js             # Match artisan by district + job type
-│   ├── routes/
+│   │   ├── africastalking.js       # │   ├── routes/
 │   │   ├── ussd.js
 │   │   ├── jobs.js
 │   │   └── artisans.js
