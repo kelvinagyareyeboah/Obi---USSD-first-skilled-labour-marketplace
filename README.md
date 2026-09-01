@@ -1,4 +1,4 @@
-sans` | Register a new artisan |
+isan |
 | `PATCH` | `/api/artisans/:id/availability
 ├── src/
 │   ├── config/
