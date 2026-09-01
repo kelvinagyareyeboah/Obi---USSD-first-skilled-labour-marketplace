@@ -2,9 +2,7 @@
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
 │   │   ├── moolre.js               # Collect
-│   │   ├── africastalking.js       # │   ├── routes/
-│   │   ├── ussd.js
-│   │   ├── jobs.js
+│   │   ├── africastalking.js       # ││   │   ├── jobs.js
 │   │   └── artisans.js
 │   ├── app.js
 │   └─├── .env.example
