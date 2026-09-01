@@ -1,7 +1,4 @@
 
-│   └─├── .env.example
----
-
 ## 🛡 Dispute resolution
 
 If a customer refuses to release payment after job completion, either party can raise a dispute. Payment is held and reviewed manually within 48 hours. If no response from either side within 48 hours of job completion, payment auto-releases to the artisan.
