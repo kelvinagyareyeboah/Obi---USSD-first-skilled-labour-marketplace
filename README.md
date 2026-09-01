@@ -1,5 +1,4 @@
-s             # Supabase client
-│   ├── controllers/
+
 │   │   ├── ussdCont        # Job completion + disputes
 │   │   └── artisanController.js    # Registration + availability
 │   ├── services/
