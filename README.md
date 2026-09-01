@@ -1,5 +1,4 @@
-
-| `POST` | `/api/artisans` | Register a new artisan |
+sans` | Register a new artisan |
 | `PATCH` | `/api/artisans/:id/availability
 ├── src/
 │   ├── config/
