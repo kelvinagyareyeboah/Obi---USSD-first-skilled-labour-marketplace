@@ -1,1 +1,1 @@
-er party can raise a dispute. Payviewed manually within 48 hours. If no response from e
+er party can raise a dispute. Payviewed manually within 48 hours. If no response fr
