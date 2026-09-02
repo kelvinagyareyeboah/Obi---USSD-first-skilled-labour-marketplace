@@ -1,1 +1,1 @@
-er party can raise a
+er party can
