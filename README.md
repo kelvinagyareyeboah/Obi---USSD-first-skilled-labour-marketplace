@@ -1,1 +1,1 @@
-er party can raise a dispute. Payviewed manually within 48 ho
+er party can raise a dispute. Payviewed manually within 
