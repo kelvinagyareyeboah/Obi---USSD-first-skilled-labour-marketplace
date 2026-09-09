@@ -1,8 +1,6 @@
 acts
 * Unverified recommendations
-* Random phone numbers
-* Informal payments
-
+* Random 
 This creates problems for both customers and artisans.
 
 ### Customers struggle with:
