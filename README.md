@@ -1,6 +1,4 @@
-:
-
-* Finding trustworthy artisans
+ns
 * Knowing whether an artisan is actually skilled
 * Getting reliable pricing
 * Risking money before work is completed
