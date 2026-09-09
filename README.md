@@ -1,9 +1,7 @@
 acts
 * Unverified recommendations
 * Random 
-This creates problems for both customers and artisans.
-
-### Customers struggle with:
+This creates problems for both custome### Customers struggle with:
 
 * Finding trustworthy artisans
 * Knowing whether an artisan is actually skilled
