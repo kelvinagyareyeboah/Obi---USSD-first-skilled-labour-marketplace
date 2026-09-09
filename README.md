@@ -1,4 +1,4 @@
-ng a reliable artisan in Ghana is often based on:
+artisan in Ghana is often based on:
 
 * Word of mouth
 * WhatsApp groups
