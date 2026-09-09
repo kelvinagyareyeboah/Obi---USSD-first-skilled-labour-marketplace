@@ -1,4 +1,4 @@
-her an artisan is actually skilled
+
 * Getting reliable pricing
 * Risking money before work is completed
 * Limited access when they don't have smartphones or internet
