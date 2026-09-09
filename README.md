@@ -1,5 +1,4 @@
 
-Obi is designed around one simple principle:
 
 **You shouldn't need a connection to find trusted skilled help.**
 
