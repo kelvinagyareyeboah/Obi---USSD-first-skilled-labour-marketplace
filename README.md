@@ -1,6 +1,5 @@
 
-* Word of mouth
-* WhatsApp groups
+* Word of
 * Personal contacts
 * Unverified recommendations
 * Random phone numbers
