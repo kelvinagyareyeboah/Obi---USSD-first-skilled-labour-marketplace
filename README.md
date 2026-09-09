@@ -1,5 +1,4 @@
-ith an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is 
-## 🚀 The Problem
+ith am
 
 Finding a reliable artisan in Ghana is often based on:
 
