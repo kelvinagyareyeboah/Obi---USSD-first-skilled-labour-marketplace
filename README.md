@@ -1,6 +1,4 @@
-
-
-Customers can simply dial a USSD code, select the service they need, choose their district, and get matched with an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is completed.
+a USSD code, select the service they need, choose their district, and get matched with an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is completed.
 
 ---
 
