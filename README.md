@@ -1,4 +1,4 @@
-artisan in Ghana is often based on:
+in Ghana is often based on:
 
 * Word of mouth
 * WhatsApp groups
