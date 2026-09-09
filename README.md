@@ -1,4 +1,4 @@
-ict, and get matched with an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is 
+ith an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is 
 ## 🚀 The Problem
 
 Finding a reliable artisan in Ghana is often based on:
