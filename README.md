@@ -1,4 +1,3 @@
-in Ghana is often based on:
 
 * Word of mouth
 * WhatsApp groups
