@@ -1,7 +1,4 @@
 
-
-**Obi** is a USSD-first marketplace connecting customers with **verified skilled artisans across Ghana** — including plumbers, electricians, carpenters, tailors, and other service professionals.
-
 Obi is designed around one simple principle:
 
 **You shouldn't need a connection to find trusted skilled help.**
