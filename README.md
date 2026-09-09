@@ -1,4 +1,4 @@
-lect the service they need, choose their district, and get matched with an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is completed.
+ed, choose their district, and get matched with an available artisan. Payments are handled securely through **Moolre**, with customer deposits held in **escrow** until the job is completed.
 
 ---
 
