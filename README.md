@@ -1,6 +1,4 @@
-
-* Word of
-* Personal contacts
+acts
 * Unverified recommendations
 * Random phone numbers
 * Informal payments
