@@ -1,6 +1,4 @@
-# Obi
-
-> **Skilled help, accessible to everyone.**
+elp, accessible to everyone.**
 
 **Obi** is a USSD-first marketplace connecting customers with **verified skilled artisans across Ghana** — including plumbers, electricians, carpenters, tailors, and other service professionals.
 
