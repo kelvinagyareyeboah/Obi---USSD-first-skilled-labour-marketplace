@@ -1,8 +1,5 @@
 
    ▼
-Dial USSD Code
-   
-   ▼
 View / Receive Artisan Match
    │
    ▼
