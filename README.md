@@ -2,7 +2,7 @@
 Deposit Secured by Moolre
    │
    ▼
-Artisan Completes Job
+Arti
    │
    ▼
 Customer Confirms Completion
