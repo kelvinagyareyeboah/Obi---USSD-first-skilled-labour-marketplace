@@ -1,9 +1,7 @@
 
    ▼
 Dial USSD Code
-   │
-Select District
-   │
+   
    ▼
 View / Receive Artisan Match
    │
