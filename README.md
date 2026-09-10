@@ -1,9 +1,8 @@
 
 * Getting reliable pricing
 * Risking money before work is completed
-* Limited access when they don't have smartphones or internet
-
-### Artisans struggle with
+* Limited access when they don't have smartphones or inte
+### Arti
 * Building credibility
 * Getting discovered o immediate network
 * Receiving secure payments
