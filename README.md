@@ -1,5 +1,4 @@
-
-* Getting discovered o immediate network
+ network
 * Receiving secure payments
 * Establishing a trusted professional reputation
 
