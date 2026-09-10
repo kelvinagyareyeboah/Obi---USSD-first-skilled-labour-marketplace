@@ -1,12 +1,5 @@
 
-Deposit Secured by Moolre
-   │
-   ▼
-Arti
-   │
-   ▼
-C
-   │
+Deposit Secured by Moolr   │
    ▼
 Payment Released
 ```
