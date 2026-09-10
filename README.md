@@ -1,12 +1,7 @@
 
 Deposit Secured by Moolr   │
    ▼
-Payment Released
-```
-
----
-
-## 📱 USSD-First
+Paymen## 📱 USSD-First
 
 Obi is built for accessibility.
 
