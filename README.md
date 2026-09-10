@@ -5,7 +5,7 @@ Deposit Secured by Moolre
 Arti
    │
    ▼
-Customer Confirms Completion
+C
    │
    ▼
 Payment Released
