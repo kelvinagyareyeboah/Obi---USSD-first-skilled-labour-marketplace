@@ -1,4 +1,4 @@
-ut downloading an aCustomer
+an aCustomer
    │
    ▼
 Dial USSD Code
