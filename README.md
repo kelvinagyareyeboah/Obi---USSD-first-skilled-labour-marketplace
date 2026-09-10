@@ -1,7 +1,5 @@
 ch
-   │
-   ▼
-Confirm Request
+st
    │
    ▼
 Deposit Secured by Moolre
