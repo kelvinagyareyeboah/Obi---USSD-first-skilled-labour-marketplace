@@ -1,8 +1,5 @@
 
 
-
-Obi is builtThere is:
-
 * ❌ No mobile app required
 * ❌ No smartphone required
 * ❌ No internet connection required
