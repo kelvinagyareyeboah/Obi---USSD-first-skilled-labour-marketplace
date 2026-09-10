@@ -1,4 +1,4 @@
-tle, acplace where customers can request skilled services **without downloading an aCustomer
+an request skilled services **without downloading an aCustomer
    │
    ▼
 Dial USSD Code
