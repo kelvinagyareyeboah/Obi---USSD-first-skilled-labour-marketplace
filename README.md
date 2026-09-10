@@ -1,5 +1,4 @@
 
-* Limited access when they don't have smartphones or inte
 ### Arti
 * Building credibility
 * Getting discovered o immediate network
