@@ -1,6 +1,4 @@
 
-   │
-   ▼
 Deposit Secured by Moolre
    │
    ▼
