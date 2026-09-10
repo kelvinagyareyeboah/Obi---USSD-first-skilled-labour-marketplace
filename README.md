@@ -5,7 +5,7 @@ yments
 
 ## 💡 The Solution
 
-Obi creates a simple, accessible marketplace where customers can request skilled services **without downloading an app or using the internet**.
+Obi creates a simple, acplace where customers can request skilled services **without downloading an app or using the internet**.
 
 ### How it works
 
