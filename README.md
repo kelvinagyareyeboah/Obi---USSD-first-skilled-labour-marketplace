@@ -1,5 +1,4 @@
- network
-* Receiving secure payments
+yments
 * Establishing a trusted professional reputation
 
 ---
