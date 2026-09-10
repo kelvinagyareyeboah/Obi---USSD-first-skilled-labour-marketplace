@@ -2,9 +2,6 @@
    ▼
 Dial USSD Code
    │
-   ▼
-
-   ▼
 Select District
    │
    ▼
