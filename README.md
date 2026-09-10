@@ -1,6 +1,6 @@
 
 * Getting reliable pricing
-* Risking money before work is completed
+* Risking money before
 * Limited access when they don't have smartphones or inte
 ### Arti
 * Building credibility
