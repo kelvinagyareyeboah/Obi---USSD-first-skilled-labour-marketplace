@@ -3,9 +3,7 @@ Deposit Secured by Moolr   │
    ▼
 Paymen## 📱 USSD-First
 
-Obi is built for accessibility.
-
-There is:
+Obi is builtThere is:
 
 * ❌ No mobile app required
 * ❌ No smartphone required
