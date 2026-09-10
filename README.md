@@ -1,6 +1,4 @@
 
-### Arti
-* Building credibility
 * Getting discovered o immediate network
 * Receiving secure payments
 * Establishing a trusted professional reputation
