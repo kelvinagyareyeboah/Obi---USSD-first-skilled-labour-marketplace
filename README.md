@@ -3,11 +3,9 @@
 * Risking money before work is completed
 * Limited access when they don't have smartphones or internet
 
-### Artisans struggle with:
-
-* Finding consistent customers
+### Artisans struggle with
 * Building credibility
-* Getting discovered outside their immediate network
+* Getting discovered o immediate network
 * Receiving secure payments
 * Establishing a trusted professional reputation
 
