@@ -1,9 +1,6 @@
 yments
 * Establishing a trusted professional reputation
 
----
-
-## 💡 The Solution
 
 Obi creates a simple, acplace where customers can request skilled services **without downloading an app or using the internet**.
 
