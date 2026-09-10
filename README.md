@@ -4,8 +4,7 @@ ut downloading an aCustomer
 Dial USSD Code
    │
    ▼
-Select Service
-   │
+
    ▼
 Select District
    │
