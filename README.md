@@ -1,6 +1,4 @@
-
-   ▼
-View / Receive Artisan Match
+ch
    │
    ▼
 Confirm Request
