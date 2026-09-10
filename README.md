@@ -1,5 +1,4 @@
 
-Deposit Secured by Moolr   │
    ▼
 Paymen## 📱 USSD-First
 
