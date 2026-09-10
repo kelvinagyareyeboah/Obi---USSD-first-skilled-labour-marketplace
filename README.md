@@ -1,4 +1,4 @@
-an request skilled services **without downloading an aCustomer
+ut downloading an aCustomer
    │
    ▼
 Dial USSD Code
