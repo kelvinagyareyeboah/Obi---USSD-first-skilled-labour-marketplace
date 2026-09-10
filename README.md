@@ -1,9 +1,7 @@
 sted professional reputation
 
 
-Obi creates a simple, acplace where customers can request skilled services **without downloading an app or using the internet**.
-
-### How it works
+Obi creates a simple, acplace where customers can request skilled services **without downloading an app or us### How it works
 
 ```text
 Customer
