@@ -1,5 +1,4 @@
-an aCustomer
-   │
+
    ▼
 Dial USSD Code
    │
