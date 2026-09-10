@@ -1,7 +1,4 @@
-tle, acplace where customers can request skilled services **without downloading an app or us### How it works
-
-```text
-Customer
+tle, acplace where customers can request skilled services **without downloading an aCustomer
    │
    ▼
 Dial USSD Code
