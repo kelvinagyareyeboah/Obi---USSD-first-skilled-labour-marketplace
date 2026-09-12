@@ -2,9 +2,7 @@ nce that funds have already been secured before starting ## 🧑🏾‍🔧 Supp
 
 Obi can support a wide range of skilled professiona| Category            | Examples                           |
 | ------------------- | ----------------------------| ⚡ Electrical        | Wiring, repairs, installations     |
-| 🪚 Carpentry        | Furniture, doors, repairs          |
-| 🧵 Tailoring        | Clothing, alterations, custom work |
-| 🧱 Masonry          | Construction as      | ❄️ Appliance Repair | AC, refrigerators, appliances      |
+| 🪚 Carpentry        | Furniture, doors, repairs       | 🧱 Masonry          | Construction as      | ❄️ Appliance Repair | AC, refrigerators, appliances      |
 | 🔩 Welding          | Metalwork and fabrication          |
 
 The marketplace can expand into additional categories as Obi grows.
