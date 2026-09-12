@@ -2,9 +2,7 @@ lace through a 1. Plumbing
 2. Electrical
 Followed by the
 Trust is at the core
-Each artisan can have a profile containing information such as:
-
-* Name
+Each artisan can have a profile containing information* Name
 * Trade / Skill
 * Location
 * District
