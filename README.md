@@ -1,4 +1,4 @@
-* ❌ No smartphone required
+
 * ❌ No internet connection required
 * ❌ No complicated registrati
 
