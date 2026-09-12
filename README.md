@@ -1,4 +1,4 @@
-nd money to an unknown**Artisans** have confidence that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
+nknown**Artisans** have confidence that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
 
 Obi can support a wide range of skilled professionals, including:
 
