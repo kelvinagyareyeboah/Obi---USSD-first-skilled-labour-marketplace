@@ -1,9 +1,6 @@
 tion* Name
 * Verification* Completed jobs
-* Availability
-
-This allows Obi to build a marketplace where custom    │
-    │ Job Comp    │
+* Avai    │ Job Comp    │
     ▼
 Artisan Paid
 ```
