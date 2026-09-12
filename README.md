@@ -1,5 +1,4 @@
-
-* ❌ No internet connection required
+ction required
 * ❌ No complicated registrati
 
 A basic feature phone is enoug
