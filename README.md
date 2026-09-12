@@ -3,8 +3,7 @@ lace through a 1. Plumbing
 Followed by their district:
 
 ```text
-Select your District
-
+Se
 1. Accra
 2. Tema
 3. Madina
