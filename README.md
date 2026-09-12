@@ -1,8 +1,6 @@
 
 Customers interact with the marketplace through a f
-Welcome to Obi
-
-2. My Requests
+Welcome
 3. Account
 4. Help
 
