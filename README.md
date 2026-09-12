@@ -1,11 +1,7 @@
 
 Customers interact with the marketplace through a f
 Welcome
-3. Account
-4. Help
-
-Select:
-```
+3. Acc```
 
 The customer can then choose:
 
