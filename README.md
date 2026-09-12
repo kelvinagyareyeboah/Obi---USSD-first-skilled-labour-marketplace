@@ -7,9 +7,7 @@ Each artisan can have a profile containing information* Name
 * Verification* Completed jobs
 * Availability
 
-This allows Obi to build a marketplace where customers can confidently request professional services.
-
----
+This allows Obi to build a marketplace where customers can confidently request pr---
 
 ## 💰 Secure Payments with Escrow
 
