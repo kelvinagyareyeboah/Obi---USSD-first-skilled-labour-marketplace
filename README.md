@@ -2,9 +2,7 @@ tion* Name
 * Verification* Completed jobs
 * Avai    │ Job Comp    │
     ▼
-Artisan Paid
-```
-
+Artis
 This protects both sides:
 
 **Customers** don't have to blindly hand money to an unknown artisan.
