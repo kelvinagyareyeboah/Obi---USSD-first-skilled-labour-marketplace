@@ -1,5 +1,4 @@
-
-Customers interact with the marketplace through a 1. Plumbing
+eract with the marketplace through a 1. Plumbing
 2. Electrical
 Followed by their district:
 
