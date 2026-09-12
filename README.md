@@ -1,9 +1,6 @@
 lace through a 1. Plumbing
 2. Electrical
-Followed by the```text```
-
-Obi then handles the matching process and connects the customer with a suitable artisan.
-
+Followed by the``
 ---
 
 ## 🔐 Verified Artisans
