@@ -1,9 +1,7 @@
 lace through a 1. Plumbing
 2. Electrical
 Followed by the```text
-S3. Madina
-4. Adenta
-5. Kasoa
+S5. Kasoa
 ...
 ```
 
