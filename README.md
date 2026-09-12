@@ -1,4 +1,4 @@
-a profile containing information* Name
+tion* Name
 * Trade / Skill* Experience
 * Verification* Completed jobs
 * Availability
