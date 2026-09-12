@@ -1,5 +1,4 @@
-lace through a 1. Plumbing
-2. Electrical
+cal
 Followed by the
 Trust is at the core
 Each artisan can have a profile containing information* Name
