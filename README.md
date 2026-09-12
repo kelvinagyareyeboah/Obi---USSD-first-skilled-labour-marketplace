@@ -1,5 +1,3 @@
-nce that funds have 
-Obi can support a wide
 
 
 ### Artisans
