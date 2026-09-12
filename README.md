@@ -1,6 +1,5 @@
 nce that funds have 
-Obi can support a wide range of skilled professiona| Category            | Examples                        
----
+Obi can support a wide
 
 
 ### Artisans
