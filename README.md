@@ -1,5 +1,4 @@
-ction required
-* ❌ No complicated registrati
+ registrati
 
 A basic feature phone is enoug
 Customers interact with the marketplace through a fa### Example
