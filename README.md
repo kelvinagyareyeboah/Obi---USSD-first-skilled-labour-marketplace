@@ -3,10 +3,7 @@ tion* Name
 * Availability
 
 This allows Obi to build a marketplace where custom    │
-    │ Job Completed
-    ▼
-Customer Confirmation
-    │
+    │ Job Comp    │
     ▼
 Artisan Paid
 ```
