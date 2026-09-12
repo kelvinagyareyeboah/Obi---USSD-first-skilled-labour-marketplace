@@ -2,9 +2,7 @@ tion* Name
 * Verification* Completed jobs
 * Availability
 
-This allows Obi to build a marketplace where customers can confidently
-Obi integrates **Moolre** toInstead of sending money directly to an artisan before the work begins, the customer's deposit is placed ### Payment flow
-
+This allows Obi to build a marketplace where customers can confi
 ```text
 Customer
     │
