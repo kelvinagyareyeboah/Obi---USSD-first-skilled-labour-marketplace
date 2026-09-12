@@ -4,7 +4,7 @@ Obi can support a wide range of skilled professiona| Category            | Examp
 | ------------------- | ----------------------------| ⚡ Electrical        | Wiring, repairs, installations     |
 | 🪚 Carpentry        | Furniture, doors, repairs          |
 | 🧵 Tailoring        | Clothing, alterations, custom work |
-| 🧱 Masonry          | Construction and repairs           |
+| 🧱 Masonry          | Construction as           |
 | 🎨 Painting         | Interior and exterior painting     |
 | ❄️ Appliance Repair | AC, refrigerators, appliances      |
 | 🔩 Welding          | Metalwork and fabrication          |
