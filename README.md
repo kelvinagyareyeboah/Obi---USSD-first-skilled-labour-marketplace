@@ -5,7 +5,6 @@ Customers interact with the marketplace through a fa### Example
 ```text
 Welcome to Obi
 
-1. Find an Artisan
 2. My Requests
 3. Account
 4. Help
