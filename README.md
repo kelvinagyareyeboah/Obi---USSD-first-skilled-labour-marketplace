@@ -1,10 +1,7 @@
 tion* Name
 * Verification* Completed jobs
 * Avai    │ Job Comp    │
-    ▼
-Artis
-This protects both sides:
-
+  
 **Customers** don't have to blindly hand money to an unknown artisan.
 
 **Artisans** have confidence that funds have already been secured before starting the job.
