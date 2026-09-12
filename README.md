@@ -1,8 +1,6 @@
 
 Customers interact with the marketplace through a 1. Plumbing
 2. Electrical
-3. Carpentry
-4. Tailori
 Followed by their district:
 
 ```text
