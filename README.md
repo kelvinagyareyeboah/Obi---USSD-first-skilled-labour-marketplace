@@ -3,9 +3,7 @@
 * ❌ No complicated registrati
 
 A basic feature phone is enoug
-Customers interact with the marketplace through a familiar USSD flow.
-
-### Example
+Customers interact with the marketplace through a fa### Example
 
 ```text
 Welcome to Obi
