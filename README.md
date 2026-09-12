@@ -3,9 +3,7 @@ nce that funds have already been secured before starting ## 🧑🏾‍🔧 Supp
 Obi can support a wide range of skilled professiona| Category            | Examples                        
 ---
 
-## 🎯 ### Customers
-
-Obi is designed for anyone who needs reliable skilled help, particularly users who may not have access to smartphones or reliable internet connectivity.
+## Obi is designed for anyone who needs reliable skilled help, particularly users who may not have access to smartphones or reliable internet connectivity.
 
 ### Artisans
 
