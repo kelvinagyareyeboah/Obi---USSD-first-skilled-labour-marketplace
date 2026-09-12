@@ -3,8 +3,7 @@ tion* Name
 * Availability
 
 This allows Obi to build a marketplace where customers canCustomer
-    │
-    │ Deposit
+
     ▼
 Moolre Escrow
     │
