@@ -4,11 +4,7 @@ tion* Name
   
 **Customers** don't have to blindly hand money to an unknown artisan.
 
-**Artisans** have confidence that funds have already been secured before starting the job.
-
----
-
-## 🧑🏾‍🔧 Supported Artisans
+**Artisans** have confidence that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
 
 Obi can support a wide range of skilled professionals, including:
 
