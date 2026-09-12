@@ -4,9 +4,7 @@ Followed by the
 Trust is at the core
 Each artisan can have a profile containing information* Name
 * Trade / Skill* Experience
-* Verification status
-* Customer ratings
-* Completed jobs
+* Verification* Completed jobs
 * Availability
 
 This allows Obi to build a marketplace where customers can confidently request professional services.
