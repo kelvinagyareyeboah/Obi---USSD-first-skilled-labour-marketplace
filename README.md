@@ -1,10 +1,6 @@
 lace through a 1. Plumbing
 2. Electrical
-Followed by the``
----
-
-## 🔐 Verified Artisans
-
+Followed by the
 Trust is at the core of Obi.
 
 Artisans are verified before being listed on the marketplace.
