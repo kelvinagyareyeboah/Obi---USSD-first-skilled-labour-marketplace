@@ -1,4 +1,4 @@
- have confidence that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
+nce that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
 
 Obi can support a wide range of skilled professionals, including:
 
