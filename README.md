@@ -2,9 +2,7 @@ tion* Name
 * Verification* Completed jobs
 * Availability
 
-This allows Obi to build a marketplace where customers     ▼
-Moolre Escrow
-    │
+This allows Obi to build a marketplace where custom    │
     │ Job Completed
     ▼
 Customer Confirmation
