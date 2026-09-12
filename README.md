@@ -3,7 +3,7 @@
 * ❌ No mobile app required
 * ❌ No smartphone required
 * ❌ No internet connection required
-* ❌ No complicated registration process
+* ❌ No complicated registrati
 
 A basic feature phone is enough to access Obi.
 
