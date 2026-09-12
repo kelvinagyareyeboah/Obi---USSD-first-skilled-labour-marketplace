@@ -1,9 +1,7 @@
 nce that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
 
 Obi can support a wide range of skilled professiona| Category            | Examples                           |
-| ------------------- | ----------------------------| ⚡ Electrical        | Wiring, repairs, installations| 🔩 Welding          | Metalwork and fabrication          |
-
-The marketplace can expand into additional categories as Obi grows.
+| ------------------- | ----------------------------| ⚡ Electrical        | Wiring, repairs, installations| 🔩 Welding          | Metalwork and fabricaThe marketplace can expand into additional categories as Obi grows.
 
 ---
 
