@@ -1,8 +1,6 @@
 nce that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
 
-Obi can support a wide range of skilled professionals, including:
-
-| Category            | Examples                           |
+Obi can support a wide range of skilled professiona| Category            | Examples                           |
 | ------------------- | ----------------------------| ⚡ Electrical        | Wiring, repairs, installations     |
 | 🪚 Carpentry        | Furniture, doors, repairs          |
 | 🧵 Tailoring        | Clothing, alterations, custom work |
