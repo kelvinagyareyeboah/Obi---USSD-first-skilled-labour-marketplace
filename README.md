@@ -3,9 +3,7 @@ nce that funds have already been secured before starting ## 🧑🏾‍🔧 Supp
 Obi can support a wide range of skilled professionals, including:
 
 | Category            | Examples                           |
-| ------------------- | ---------------------------------- |
-| 🔧 Plumbing         | Pipe repairs, installations, leaks |
-| ⚡ Electrical        | Wiring, repairs, installations     |
+| ------------------- | ----------------------------| ⚡ Electrical        | Wiring, repairs, installations     |
 | 🪚 Carpentry        | Furniture, doors, repairs          |
 | 🧵 Tailoring        | Clothing, alterations, custom work |
 | 🧱 Masonry          | Construction and repairs           |
