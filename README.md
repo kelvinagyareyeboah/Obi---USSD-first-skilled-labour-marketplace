@@ -1,4 +1,4 @@
-ers** don't have to blindly hand money to an unknown**Artisans** have confidence that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
+have to blindly hand money to an unknown**Artisans** have confidence that funds have already been secured before starting ## 🧑🏾‍🔧 Supported Artisans
 
 Obi can support a wide range of skilled professionals, including:
 
