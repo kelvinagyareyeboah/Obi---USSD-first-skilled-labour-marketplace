@@ -1,6 +1,4 @@
-tion* Name
-* Verification* Completed jobs
-* Avai    │ Job Comp    │
+tion* Na* Avai    │ Job Comp    │
   
 **Customers** don't have to blindly hand money to an unknown artisan.
 
