@@ -8,9 +8,7 @@ This allows Obi to build a marketplace where customers can confidently request p
 
 ## 💰 Secure Payments with Escrow
 
-Obi integrates **Moolre** to facilitate payments.
-
-Instead of sending money directly to an artisan before the work begins, the customer's deposit is placed into **escrow**.
+Obi integrates **Moolre** toInstead of sending money directly to an artisan before the work begins, the customer's deposit is placed into **escrow**.
 
 ### Payment flow
 
