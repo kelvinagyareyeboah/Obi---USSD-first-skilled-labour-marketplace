@@ -2,8 +2,7 @@
 * ❌ No internet connection required
 * ❌ No complicated registrati
 
-A basic feature phone is enough to access Obi.
-
+A basic feature phone is enoug
 Customers interact with the marketplace through a familiar USSD flow.
 
 ### Example
