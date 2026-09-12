@@ -1,8 +1,7 @@
 
 
 ### Artisans
-
-Independent skilled workers can use Obi to:
+killed workers can use Obi to:
 
 * Find new customers
 * Receive job requests
