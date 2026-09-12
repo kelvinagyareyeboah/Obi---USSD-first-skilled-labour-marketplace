@@ -1,8 +1,5 @@
 
-
-Customers interact with the marketplace through a fa### Example
-
-```text
+Customers interact with the marketplace through a f
 Welcome to Obi
 
 2. My Requests
