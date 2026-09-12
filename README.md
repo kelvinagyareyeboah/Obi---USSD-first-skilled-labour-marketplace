@@ -2,9 +2,7 @@ tion* Name
 * Verification* Completed jobs
 * Availability
 
-This allows Obi to build a marketplace where customers can confi
-```text
-Customer
+This allows Obi to build a marketplace where customers canCustomer
     │
     │ Deposit
     ▼
