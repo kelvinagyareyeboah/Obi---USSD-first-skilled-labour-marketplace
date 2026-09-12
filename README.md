@@ -1,5 +1,4 @@
-
-Each artisan can have a profile containing information* Name
+a profile containing information* Name
 * Trade / Skill* Experience
 * Verification* Completed jobs
 * Availability
