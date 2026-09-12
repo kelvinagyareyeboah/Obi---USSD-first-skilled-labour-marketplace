@@ -3,10 +3,7 @@ lace through a 1. Plumbing
 Followed by the
 Trust is at the core
 Each artisan can have a profile containing information* Name
-* Trade / Skill
-* Location
-* District
-* Experience
+* Trade / Skill* Experience
 * Verification status
 * Customer ratings
 * Completed jobs
