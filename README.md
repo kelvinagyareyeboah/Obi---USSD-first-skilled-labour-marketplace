@@ -3,9 +3,7 @@ tion* Name
 * Availability
 
 This allows Obi to build a marketplace where customers can confidently
-Obi integrates **Moolre** toInstead of sending money directly to an artisan before the work begins, the customer's deposit is placed into **escrow**.
-
-### Payment flow
+Obi integrates **Moolre** toInstead of sending money directly to an artisan before the work begins, the customer's deposit is placed ### Payment flow
 
 ```text
 Customer
