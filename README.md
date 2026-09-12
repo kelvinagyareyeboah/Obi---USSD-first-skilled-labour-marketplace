@@ -1,10 +1,6 @@
 
 Customers interact with the marketplace through a f
-Welcome
-3. Acc```
-
-The customer can tSelect a Service
-
+Welcom
 1. Plumbing
 2. Electrical
 3. Carpentry
