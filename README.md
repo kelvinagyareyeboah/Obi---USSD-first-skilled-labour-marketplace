@@ -2,7 +2,7 @@
 
 ### Artisans
 fessional reputation
-ir visibility
+irity
 * 
 ---
 
