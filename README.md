@@ -1,7 +1,6 @@
 
 ## 🌍
-Ghana has a large informal skilled-labor market, but discovering and 
-**USSD + Artisan Verification + Location Escrow**
+Ghana has a large informal skilled-labor market, but discovering and Artisan Verification + Location Escrow**
 
 ible marketplace.
 
