@@ -1,8 +1,7 @@
 
 ## 🌍
 Ghana has a large informal skilled-labor market, but discovering and trusting the 
-Obi bridges this gap by combining:
-
+Obi bridges this gap 
 **USSD + Artisan Verification + Location Matching + Escrow**
 
 into one accessible marketplace.
