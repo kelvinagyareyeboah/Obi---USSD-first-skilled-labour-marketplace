@@ -1,9 +1,7 @@
 
 
 ### Artisans
-kirs can 
-sts
-* Build their professional reputation
+fessional reputation
 ir visibility
 * Receive secure payments
 
