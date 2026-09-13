@@ -3,8 +3,7 @@
 ### Artisans
 fessional reputation
 ir visibility
-* Receive secure payments
-
+* 
 ---
 
 ## 🌍 Why Obi?
