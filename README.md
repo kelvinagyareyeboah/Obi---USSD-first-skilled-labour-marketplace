@@ -2,7 +2,7 @@
 
 ### Artisans
 kirs can 
-* Find equests
+sts
 * Build their professional reputation
 * Increase their visibility
 * Receive secure payments
