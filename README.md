@@ -4,7 +4,7 @@
 kirs can 
 sts
 * Build their professional reputation
-* Increase their visibility
+ir visibility
 * Receive secure payments
 
 ---
