@@ -1,7 +1,7 @@
 
 
 ### Artisans
-killed workers can 
+kirs can 
 * Find equests
 * Build their professional reputation
 * Increase their visibility
