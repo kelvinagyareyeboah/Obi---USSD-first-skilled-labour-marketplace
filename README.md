@@ -2,8 +2,7 @@
 
 ### Artisans
 killed workers can 
-* Find new customers
-* Receive job requests
+* Find equests
 * Build their professional reputation
 * Increase their visibility
 * Receive secure payments
