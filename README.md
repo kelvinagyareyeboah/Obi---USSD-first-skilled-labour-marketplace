@@ -1,8 +1,7 @@
 
 
 ### Artisans
-fessional reputation
-irity
+
 * 
 ---
 
