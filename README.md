@@ -1,6 +1,6 @@
 
 ## 🌍
-Ghana has a large informal skilled-labor market, but discovering and Artisan Verification + 
+Ghana has a large informal skilled-labor market, but discovering and Artisan Von + 
 ible marketplace.
 
 The goal is to make finding skilled help as simple as:
