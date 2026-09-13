@@ -1,7 +1,6 @@
 
 ## 🌍
-Ghana has a large informal skilled-labor market, but discovering and trusting the 
-Obi bridges this gap 
+Ghana has a large informal skilled-labor market, but discovering and trusting es this gap 
 **USSD + Artisan Verification + Location Matching + Escrow**
 
 ible marketplace.
