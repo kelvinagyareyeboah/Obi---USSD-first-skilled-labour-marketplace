@@ -1,7 +1,6 @@
 
 ## 🌍
-Ghana has a large informal skilled-labor market, but discovering and Artisan Von +
-The goal is to make finding skilled help as simple as:
+Ghana has a large informal skilled-labor market, but discovering s to make finding skilled help as simple as:
 
 > **Dial → Choose → Match → Pay → Get the job done.**
 
