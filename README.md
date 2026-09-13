@@ -1,12 +1,6 @@
 
-
-### Artisans
-
-* 
----
-
 ## 🌍
-Ghana has a large informal skilled-labor market, but discovering and trusting the right professional remains difficult.
+Ghana has a large informal skilled-labor market, but discovering and trusting the right profession difficult.
 
 Obi bridges this gap by combining:
 
