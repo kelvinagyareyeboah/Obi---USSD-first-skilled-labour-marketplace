@@ -1,8 +1,7 @@
 
 
 ### Artisans
-killed workers can use Obi to:
-
+killed workers can 
 * Find new customers
 * Receive job requests
 * Build their professional reputation
