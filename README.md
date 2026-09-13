@@ -6,8 +6,7 @@ ir visibility
 * 
 ---
 
-## 🌍 Why Obi?
-
+## 🌍
 Ghana has a large informal skilled-labor market, but discovering and trusting the right professional remains difficult.
 
 Obi bridges this gap by combining:
