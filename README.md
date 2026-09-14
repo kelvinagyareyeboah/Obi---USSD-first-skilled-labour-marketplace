@@ -3,8 +3,7 @@
 * Service category selection
 * Distr
 * Artisan recommen
-* Deposit payments
-* Escrow protection
+* Deposit paymen
 * Job status tracking
 * Completion confirmation
 * Artisan ratings
