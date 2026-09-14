@@ -5,8 +5,7 @@ Ghana has a large informal skilled-labor market, but discovering s to make findi
 > **D
 * Service category selection
 * District-based matching
-* Artisan recommendations
-* Job requests
+* Artisan recommen
 * Deposit payments
 * Escrow protection
 * Job status tracking
