@@ -1,7 +1,7 @@
 
 > **D
 * Service category selection
-* District-based matching
+* Distr
 * Artisan recommen
 * Deposit payments
 * Escrow protection
