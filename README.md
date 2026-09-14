@@ -2,9 +2,7 @@
 ## 🌍
 Ghana has a large informal skilled-labor market, but discovering s to make finding skilled help as simple as:
 
-> **Dia
-
-* USSD service discovery
+> **D
 * Service category selection
 * District-based matching
 * Artisan recommendations
