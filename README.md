@@ -2,8 +2,7 @@
 ## 🌍
 Ghana has a large informal skilled-labor market, but discovering s to make finding skilled help as simple as:
 
-> **Dial → Choose → Match → Pay → Get the job
-## 🏗️ Core Features
+> **Dial → Choose → Ma
 
 ### Customer
 
