@@ -7,8 +7,7 @@
 * Artisan registration
 * Verification
 * Skill/category selection
-* Service area
-* Availability management
+  
 * Job requests
 * Job acceptance
 * Job status updates
