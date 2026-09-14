@@ -4,7 +4,7 @@
 * Distr
 * Artisan recommen
 * Deposit paymen
-* Job status tracking
+  
 * Completion confirmation
 * Artisan ratings
 
