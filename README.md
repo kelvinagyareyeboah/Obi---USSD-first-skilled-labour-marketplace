@@ -2,9 +2,7 @@
 > **D
 * Service category selection
 * Distr
-* Artisan recommen
-* Deposit paymen
-  
+* Artis  
 * Completion confirmation
 * Artisan ratings
 
