@@ -1,4 +1,4 @@
-ormal skilled-labor market, but discovering s to make finding skilled help as simple as:
+-labor market, but discovering s to make finding skilled help as simple as:
 
 > **D
 * Service category selection
