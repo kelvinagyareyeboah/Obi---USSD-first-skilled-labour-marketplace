@@ -1,5 +1,4 @@
 
-> **D
 * Service category selection
 * Distr
 * Arti
