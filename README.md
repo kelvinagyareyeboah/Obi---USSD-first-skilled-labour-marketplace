@@ -1,6 +1,4 @@
 
-* Arti
-### Artisan
 
 * Artisan registration
 * Verification
