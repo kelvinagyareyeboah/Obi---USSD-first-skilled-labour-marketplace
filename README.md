@@ -1,4 +1,4 @@
--labor market, but discovering s to make finding skilled help as simple as:
+t discovering s to make finding skilled help as simple as:
 
 > **D
 * Service category selection
