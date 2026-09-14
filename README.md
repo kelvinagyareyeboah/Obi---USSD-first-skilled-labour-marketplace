@@ -1,4 +1,3 @@
-ing skilled help as simple as:
 
 > **D
 * Service category selection
