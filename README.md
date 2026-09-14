@@ -2,10 +2,7 @@
 > **D
 * Service category selection
 * Distr
-* Artis  
-* Completion confirmation
-* Artisan ratings
-
+* Arti
 ### Artisan
 
 * Artisan registration
