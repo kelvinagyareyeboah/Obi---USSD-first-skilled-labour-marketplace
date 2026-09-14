@@ -1,4 +1,4 @@
-t discovering s to make finding skilled help as simple as:
+ing skilled help as simple as:
 
 > **D
 * Service category selection
