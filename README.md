@@ -1,7 +1,5 @@
 
-* Customer ratings
 
-### Platform
 
 * Artisan verification
 * Customer management
