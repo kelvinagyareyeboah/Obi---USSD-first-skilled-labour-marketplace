@@ -1,7 +1,4 @@
 
-
-
-* Artisan verifica
 * Job management
 * Location management
 * Payment management
