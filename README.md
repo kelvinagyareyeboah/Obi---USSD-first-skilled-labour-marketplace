@@ -1,6 +1,5 @@
 
-
-* Artisan registration
+registration
 * Verification
 * Skill/category selection
   
