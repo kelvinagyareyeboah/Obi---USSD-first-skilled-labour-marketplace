@@ -1,6 +1,4 @@
-
-* Verification
-* Skill/category selection
+lection
   
 * ance
 * Job status updates
