@@ -1,8 +1,7 @@
 
 
 
-* Artisan verification
-* Customer management
+* Artisan verifica
 * Job management
 * Location management
 * Payment management
