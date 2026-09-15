@@ -1,5 +1,4 @@
 
-* Job management
 * Location management
 * Payment management
 * Escrow management
