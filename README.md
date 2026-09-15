@@ -7,8 +7,7 @@
 
 ---
 
-## 🏛️ System Architecture
-
+## 🏛️ System
 A possible Obi architecture:
 
 ```text
