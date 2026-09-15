@@ -3,8 +3,7 @@ registration
 * Verification
 * Skill/category selection
   
-* Job requests
-* Job acceptance
+* ance
 * Job status updates
 * Earnings tracking
 * Customer ratings
