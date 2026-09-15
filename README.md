@@ -1,6 +1,4 @@
-lection
-  
-* ance
+
 * Job status updates
 * Earnings tracking
 * Customer ratings
