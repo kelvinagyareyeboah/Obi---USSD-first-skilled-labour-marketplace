@@ -1,5 +1,4 @@
-
-* Job status updates
+pdates
 * Earnings tracking
 * Customer ratings
 
