@@ -1,5 +1,4 @@
 
-registration
 * Verification
 * Skill/category selection
   
