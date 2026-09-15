@@ -1,5 +1,4 @@
-pdates
-* Earnings tracking
+
 * Customer ratings
 
 ### Platform
