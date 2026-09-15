@@ -2,8 +2,7 @@
 * Location management
 * Payment management
 * Escrow management
-* Dispute handling
-* Ratings & reviews
+* Dispute han
 * Marketplace analytics
 
 ---
