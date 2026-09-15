@@ -1,7 +1,6 @@
 
 * Location management
 * Payment management
-* Escrow management
 * Dispute han
 * Marketplace analytics
 
