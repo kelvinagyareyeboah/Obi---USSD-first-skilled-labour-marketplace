@@ -11,9 +11,7 @@ Key mechanisms include:
 
 * Escrow payments
 * Job status tracking
-* Dispute resolution
-* Fraud monitoring
-
+* 
 ---
 
 ## 📈 Future Vision
