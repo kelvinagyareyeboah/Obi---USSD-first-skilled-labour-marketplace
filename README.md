@@ -5,8 +5,7 @@ If there is a
 DISPUTED
 ```
 
-and be handled through 
-
+and 
 Obi is designed with trust at every stage of 
 Key mechanisms include:
 
