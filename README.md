@@ -1,7 +1,6 @@
   │ │  
 ---
 
-## 🔄 Job Lifecycle
 
 A typical 
     ↓
