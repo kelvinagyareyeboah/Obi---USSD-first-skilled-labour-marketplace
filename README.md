@@ -2,7 +2,7 @@
 PAID
 ```
 
-If there is a problem, the job can enter:
+If there is a pe job can enter:
 
 ```text
 DISPUTED
