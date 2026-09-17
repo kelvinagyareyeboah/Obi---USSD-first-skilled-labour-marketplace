@@ -2,7 +2,7 @@
 ---
 
 
-A typical 
+A
     ↓
 IN_PROGRESS
     ↓
