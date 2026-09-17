@@ -1,6 +1,6 @@
 
 Obi's long-term vision is to become a **trusted digital infras
-* Smart ommendations
+ons
 * Artisan performance 
 * Recurring service bookings
 * Emergency service requests
