@@ -16,8 +16,7 @@ Key mechanisms include:
 
 ## 📈 Future Vision
 
-Obi's long-term vision is to become a **trusted digital infrastructure layer for Ghana's skilled-service economy**.
-
+Obi's long-term vision is to become a **trusted digital infrastructure 
 Future possibilities include:
 
 * Mobile/web dashboard for artisans
