@@ -1,6 +1,6 @@
 
-* Location management
-* Panagement
+* Location mament
+
 
 * Marketpl
 ## 🏛️ System
