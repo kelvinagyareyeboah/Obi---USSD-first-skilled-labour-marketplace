@@ -3,7 +3,7 @@
 
 
 * Marketpl
-## 🏛️ System
+##
 A possible Obi architecture:
 
 ```text
