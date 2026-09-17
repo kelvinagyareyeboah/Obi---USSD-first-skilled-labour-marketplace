@@ -1,6 +1,4 @@
 
-PAID
-```
 
 If there is a pe job can enter:
 
