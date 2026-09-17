@@ -1,6 +1,5 @@
 
 Obi's long-term vision is to become a **trusted digital infrastructure 
-Future possibilities include:
 
 * Mobile/web dashboard for artisans
 * AI-powered ng
