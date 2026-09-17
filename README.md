@@ -1,9 +1,5 @@
 
-A possible Obi architecture:
-
-`
-                    ┌─────────────────┐
-                    │     Customer    │
+A possible Obi      Customer    │
                     │    USSD Phone   │
                     └────────┬────────┘
                              │
