@@ -14,8 +14,7 @@ and be handled through Obi's dispute-resolution process.
 
 ## 🛡️ Trust & Safety
 
-Obi is designed with trust at every stage of the transaction.
-
+Obi is designed with trust at every stage of 
 Key mechanisms include:
 
 * Artisan verification
