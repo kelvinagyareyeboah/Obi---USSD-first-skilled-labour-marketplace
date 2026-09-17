@@ -1,8 +1,8 @@
 
 ```
 
-and 
-Obi is designed with trust at every stage of 
+an
+Obi trust at every stage of 
 Key mechanisms include:
 
 * Artisan verification
