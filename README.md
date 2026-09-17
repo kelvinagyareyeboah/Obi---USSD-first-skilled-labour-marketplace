@@ -1,7 +1,7 @@
 
 * Location management
 * Payment management
-* Dispute han
+
 * Marketpl
 ## 🏛️ System
 A possible Obi architecture:
