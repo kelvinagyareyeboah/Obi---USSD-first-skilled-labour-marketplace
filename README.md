@@ -1,8 +1,6 @@
 
  
-Key mechanisms
-
-* Customer ratings
+Key mechanis
 
 *
 
