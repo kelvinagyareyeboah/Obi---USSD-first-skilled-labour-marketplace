@@ -1,6 +1,6 @@
 
-A possible Obi      Customer    │
-              
+A possible Obi      Cu   │
+        
                     └────────┬────────┘
                              │
                              ▼
