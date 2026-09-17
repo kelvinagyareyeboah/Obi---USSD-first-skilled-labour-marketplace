@@ -11,8 +11,7 @@ A
                     ┌─────────────────┐
                     │   Obi Backend   │
                     │                 │
-                    │ Matching Engine │
-                    │ Job Management  │
+                    │ Matching   │
                     │ User Management │
                     └───────┬─────────┘
                             │
