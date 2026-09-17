@@ -1,6 +1,6 @@
 
 * Location management
-* Payment management
+* Panagement
 
 * Marketpl
 ## 🏛️ System
