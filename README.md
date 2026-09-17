@@ -16,10 +16,7 @@ Future possibilities include:
 * Recurring service bookings
 * Emergency service requests
 * Expansion across West Africa
-* Credit and financial services for verified artisans
-
----
-
+* Credit and 
 ## 🗺️ Roadmap
 
 ### 
