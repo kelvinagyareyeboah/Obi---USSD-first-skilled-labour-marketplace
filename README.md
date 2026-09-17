@@ -1,11 +1,4 @@
-  │ │  
----
 
-
-A
-    ↓
-IN_PROGRESS
-    ↓
 COMPLETED
     ↓
 CONFIRMED
