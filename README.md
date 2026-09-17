@@ -6,9 +6,6 @@ Key mechanisms
 * Customer ratings
 
 * Escrow payments
-* g
-* 
----
 
 ## 📈 Future Vision
 
