@@ -1,8 +1,8 @@
 
 ```
 
-an
-Obi trust at every stage of 
+
+ 
 Key mechanisms include:
 
 * Artisan verification
