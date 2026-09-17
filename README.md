@@ -26,8 +26,7 @@ Future possibilities include:
 
 ## 🗺️ Roadmap
 
-### Phase 1 — MVP
-
+### 
 * [ ] USSD customer flow
 * [ ] Artisan registration
 * [ ] Artisan verification
