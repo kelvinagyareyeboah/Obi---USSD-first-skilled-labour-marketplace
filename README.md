@@ -1,6 +1,5 @@
 
-Obi's long-term vision is to become a **trusted digital infras
-ons
+Obi's long-term vision is to become a **trusted digital 
 * Artisan performance 
 * Recurring service bookings
 * Emergency service requests
