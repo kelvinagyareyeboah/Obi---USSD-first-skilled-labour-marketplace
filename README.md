@@ -1,7 +1,6 @@
 
 
-If there is a 
-```text
+If there 
 DISPUTED
 ```
 
