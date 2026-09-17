@@ -1,8 +1,4 @@
 
-COMPLETED
-    ↓
-C
-    ↓
 PAID
 ```
 
