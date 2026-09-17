@@ -1,9 +1,7 @@
 
-Obi's long-term vision is to become a **trusted digital infrastr
-* 
+Obi's long-term vision is to become a **trusted digital infras
 * Smart pricing recommendations
-* Artisan performance analytics
-* Business accounts
+* Artisan performance 
 * Recurring service bookings
 * Emergency service requests
 * Expansion across West Africa
