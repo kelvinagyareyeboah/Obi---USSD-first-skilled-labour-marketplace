@@ -13,13 +13,7 @@ ent │
 
 ## 🔄 Job Lifecycle
 
-A typical job follows this lifecycle:
-
-```text
-REQUESTED
-    ↓
-MATCHED
-    ↓
+A typical job 
 ACCEPTED
     ↓
 FUNDED
