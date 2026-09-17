@@ -1,6 +1,4 @@
-  │ │  Payments  │ │  
-```
-
+  │ │  
 ---
 
 ## 🔄 Job Lifecycle
