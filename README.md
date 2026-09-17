@@ -1,8 +1,6 @@
 
-Obi's long-term vision is to become a **trusted digital infrastructure 
-
-* Mobile/web dashboard for artisans
-* AI-powered ng
+Obi's long-term vision is to become a **trusted digital infrastr
+* 
 * Smart pricing recommendations
 * Artisan performance analytics
 * Business accounts
