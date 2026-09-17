@@ -1,15 +1,9 @@
 
- 
-Key mechanis
-
-*
-
-## 
 Obi's long-term vision is to become a **trusted digital infrastructure 
 Future possibilities include:
 
 * Mobile/web dashboard for artisans
-* AI-powered artisan matching
+* AI-powered ng
 * Smart pricing recommendations
 * Artisan performance analytics
 * Business accounts
