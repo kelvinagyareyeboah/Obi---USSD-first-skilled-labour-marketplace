@@ -1,7 +1,7 @@
 
 A possible Obi architecture:
 
-```text
+`
                     ┌─────────────────┐
                     │     Customer    │
                     │    USSD Phone   │
