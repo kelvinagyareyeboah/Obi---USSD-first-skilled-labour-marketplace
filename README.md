@@ -1,9 +1,4 @@
 
-* Location mament
-
-
-* Marketpl
-##
 A possible Obi architecture:
 
 ```text
