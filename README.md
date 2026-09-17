@@ -1,7 +1,6 @@
 
 
-If there is a pe job can enter:
-
+If there is a 
 ```text
 DISPUTED
 ```
