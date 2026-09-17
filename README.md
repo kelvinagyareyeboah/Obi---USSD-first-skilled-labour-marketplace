@@ -1,7 +1,7 @@
 
  
 Key mechanisms
-* Artisan veion
+* 
 
 * Customer ratings
 
