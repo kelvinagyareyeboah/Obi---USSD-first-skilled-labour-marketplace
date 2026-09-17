@@ -5,11 +5,7 @@ If there is a
 DISPUTED
 ```
 
-and be handled through Obi's dispute-resolution process.
-
----
-
-## 🛡️ Trust & Safety
+and be handled through 
 
 Obi is designed with trust at every stage of 
 Key mechanisms include:
