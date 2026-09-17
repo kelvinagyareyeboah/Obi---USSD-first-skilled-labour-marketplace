@@ -1,10 +1,10 @@
 
-Obi's long-term vision is to become a **trusted digital 
+Obi's long-term vision is to become a **trusted digital
 * Artisance 
 * Recurring serviokings
-* Emergency service requests
+* Emergency servequests
 * Expansion across West 
-## 🗺️ Roadmap
+## 
 
 ### 
 * [ ] USSD customer flow
