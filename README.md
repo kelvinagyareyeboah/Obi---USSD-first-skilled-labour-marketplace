@@ -1,7 +1,7 @@
 
 COMPLETED
     ↓
-CONFIRMED
+C
     ↓
 PAID
 ```
