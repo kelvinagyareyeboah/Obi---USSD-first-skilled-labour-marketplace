@@ -1,10 +1,6 @@
 
-```
-
-
  
-Key mechanisms include:
-
+Key mechanisms
 * Artisan verification
 
 * Customer ratings
