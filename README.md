@@ -8,7 +8,7 @@ Key mechanisms include:
 * Artisan verification
 * Location-based matching
 * Customer ratings
-* Transaction records
+
 * Escrow payments
 * Job status tracking
 * Dispute resolution
