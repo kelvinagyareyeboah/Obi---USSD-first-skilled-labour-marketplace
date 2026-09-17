@@ -1,6 +1,6 @@
 
 A possible Obi      Customer    │
-                    │    USSD Phone   │
+                     ne   │
                     └────────┬────────┘
                              │
                              ▼
