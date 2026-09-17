@@ -1,7 +1,7 @@
 
  
 Key mechanisms
-* Artisan verification
+* Artisan veion
 
 * Customer ratings
 
