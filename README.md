@@ -10,7 +10,7 @@ Key mechanisms include:
 * Customer ratings
 
 * Escrow payments
-* Job status tracking
+* g
 * 
 ---
 
