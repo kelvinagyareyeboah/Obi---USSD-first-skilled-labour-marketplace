@@ -5,10 +5,7 @@
 
 ## 🔄 Job Lifecycle
 
-A typical job 
-ACCEPTED
-    ↓
-FUNDED
+A typical 
     ↓
 IN_PROGRESS
     ↓
