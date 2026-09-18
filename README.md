@@ -4,7 +4,7 @@ Obi's long-term vision is
 * [ ]  categories
 * rkflow
 * [ 
-* [ ] Artisan dashboard
+* ashboard
 * [ ] Customer dashboard
 * [ ] Dispute management
 * [ ] Notifications
