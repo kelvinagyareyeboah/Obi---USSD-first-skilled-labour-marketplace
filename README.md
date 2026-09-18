@@ -4,8 +4,7 @@ Obi's long-term vision is
 * [ ] Artisan verification
 * [ ] Service categories
 * [  matching
-* [ ] Job requests
- integration
+
 * [ ] Escrow workflow
 * [ ] Job completion confirmation
 
