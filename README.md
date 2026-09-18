@@ -6,9 +6,7 @@ an
 * [ ] 
 ### Phase 3 — Scale
 
-* [ ] AI-powered matching
-* [ ] Advanced pricing
-* [ ] Emergency services
+* [ ces
 * [ ] Business accounts
 * [ ] Nationwide expansion
 * [ ] Regional expansion
