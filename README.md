@@ -3,5 +3,5 @@
 ---
 
 ##
-**Find sAnywhere. Without the in
+**Find ywhere. Without the in
 > **
