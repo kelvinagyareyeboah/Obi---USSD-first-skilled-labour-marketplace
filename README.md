@@ -2,9 +2,7 @@
 Obi's long-term vision is 
 * Emergency 
 * 
-The exact technology stack can evolve, but Obi's architecture can be built ngoDB**
-* **Moolre**
-* **REST APIs**
+The exact technology stack can evolve, but Obi's architecture can be 
 * **Location & district services**
 * **Admin Dashboard**
 * **Authentication & verification services**
