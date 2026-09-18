@@ -3,7 +3,7 @@ Obi's long-term vision is
 * Emergency 
 * [ ] Artisan verification
 * [ ] Service categories
-* [ ] District-based matching
+* [  matching
 * [ ] Job requests
 * [ ] Moolre payment integration
 * [ ] Escrow workflow
