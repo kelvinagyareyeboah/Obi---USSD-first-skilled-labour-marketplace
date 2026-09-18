@@ -5,7 +5,7 @@ Obi's long-term vision is
 * [ ] Service categories
 * [  matching
 * [ ] Job requests
-* [ ] Moolre payment integration
+ integration
 * [ ] Escrow workflow
 * [ ] Job completion confirmation
 
