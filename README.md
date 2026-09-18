@@ -4,4 +4,4 @@
 
 ##
 **Find skillelp. Anywhere. Without the in
-> **Dial.. Get it done. 
+> **Dial.. Get it do
