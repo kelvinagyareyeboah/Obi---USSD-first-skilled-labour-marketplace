@@ -10,15 +10,7 @@ Customer and artisan payments should be protected throughout the transaction.
 
 ### Opportunity
 
-Obi should help skilled artisans turn their skills into sustainable opportunities.
-
----
-
-## 📄 License
-
-This project is proprietary.
-
-All rights reserved.
+Obi should help skilled artisans turn their skills inable 
 
 ---
 
