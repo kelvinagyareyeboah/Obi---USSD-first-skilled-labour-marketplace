@@ -4,17 +4,10 @@ Obi's long-term vision is
 * ashboard
 an
 * [ ] 
-### Phase 3 — Scale
-
+### Phase 3 —
 * [ ces
 * [ ] Business accounts
-* [ ] Nationwide expansion
-* [ ] Regional expansion
-
----
-
-## 🧰 Technology
-
+* [ ] 
 The exact technology stack can evolve, but Obi's architecture can be built around:
 
 * **USSD Gateway**
