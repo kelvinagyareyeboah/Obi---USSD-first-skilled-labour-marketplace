@@ -3,8 +3,7 @@ Obi's long-term vision is
 * Emergency 
 * [ ]  categories
 * rkflow
-* [ ] Job completion confirmation
-
+* [ ] 
 ### reviews
 * [ ] Artisan dashboard
 * [ ] Customer dashboard
