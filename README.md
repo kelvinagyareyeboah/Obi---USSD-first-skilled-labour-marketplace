@@ -1,11 +1,7 @@
 
 Obi's long-term vision is 
 * Emergency 
-* ashboard
-an
 * 
-* [ ] Business accounts
-* [ ] 
 The exact technology stack can evolve, but Obi's architecture can be built around:
 
 * **USSD Gateway**
