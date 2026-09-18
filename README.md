@@ -1,8 +1,7 @@
 
 Obi's long-term vision is 
 * Emergency 
-* [ ] Artisan verification
-* [ ] Service categories
+* [ ]  categories
 * [  matching
 
 * [ ] Escrow workflow
