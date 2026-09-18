@@ -3,6 +3,6 @@
 ---
 
 ##
-**Find skilled help. Anywhere. Without the internet.**
+**Find skillehelp. Anywhere. Without the internet.**
 
 > **Dial. Match. Get it done. 
