@@ -3,6 +3,6 @@
 ---
 
 ##
-**Find skillelp. Anywhere. Without the internet.**
+**Find skillelp. Anywhere. Without the intern
 
 > **Dial. Match. Get it done. 
