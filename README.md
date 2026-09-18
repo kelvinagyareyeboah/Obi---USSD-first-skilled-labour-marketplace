@@ -4,9 +4,7 @@ Obi's long-term vision is
 
 Technology 
 
-### Trust
-
-Every marketplace interaction should reduce uncertainty between customers and artisans.
+omers and artisans.
 
 ### Simplicity
 
