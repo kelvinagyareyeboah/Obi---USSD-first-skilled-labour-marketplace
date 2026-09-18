@@ -1,6 +1,5 @@
 
-### Security
-
+###
 Customer and apayments should be protected throughout the transaction.
 
 
