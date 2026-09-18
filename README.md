@@ -1,6 +1,6 @@
 
 ###
-Customer and apayments should be protected throughout the transaction.
+Customer and apayments should 
 
 
 
