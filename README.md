@@ -2,10 +2,7 @@
 Obi's long-term vision is to become a **trusted digital
 * 
 * Emergency servequests
-* Expansion across West 
-## 
 
-### 
 * [ ] USSD customer flow
 * [ ] Artisan registration
 * [ ] Artisan verification
