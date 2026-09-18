@@ -1,7 +1,6 @@
 
 Obi's long-term vision is to become a **trusted digital
-* Artisance 
-* Recurring serviokings
+* 
 * Emergency servequests
 * Expansion across West 
 ## 
