@@ -1,13 +1,10 @@
 
 Obi's long-term vision is 
 * Emergency 
-
-* [ 
 * ashboard
 anagement
 * [ ] Notifications
-* [ ] Earnings management
-* [ ] Marketplace analytics
+* [ ] Earnings  analytics
 
 ### Phase 3 — Scale
 
