@@ -1,8 +1,4 @@
 
-###
-Customer and apayments should 
-
-
 
 ---
 
