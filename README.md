@@ -16,5 +16,4 @@ Customer and apayments should be protected throughout the transaction.
 
 **Find skilled help. Anywhere. Without the internet.**
 
-> **Dial. Match. Get it done.**
-
+> **Dial. Match. Get it done. 
