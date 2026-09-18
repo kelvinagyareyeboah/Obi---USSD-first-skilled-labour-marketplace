@@ -1,10 +1,6 @@
 
-Obi's long-term vision is 
-* 
-
 Technology 
 
-omers and artisans.
 
 ### Simplicity
 
