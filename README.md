@@ -6,11 +6,9 @@ Technology
 
 ### Security
 
-Customer and artisan payments should be protected throughout the transaction.
+Customer and apayments should be protected throughout the transaction.
 
-### Opportunity
 
-Obi should help skilled artisans turn their skills inable 
 
 ---
 
