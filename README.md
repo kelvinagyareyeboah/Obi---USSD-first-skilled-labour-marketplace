@@ -2,9 +2,7 @@
 Technology 
 
 
-### Simplicity
-
-Finding a skilled professional should take minutes, not hours.
+### 
 
 ### Security
 
