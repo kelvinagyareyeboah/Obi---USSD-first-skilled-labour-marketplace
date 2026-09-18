@@ -1,11 +1,7 @@
 
 Obi's long-term vision is 
 * Emergency 
-* 
-The exact technology stack can evolve, but Obi's architecture ion & verification services**
-
-## 🔑 Product Principles
-
+y stack can evolve, 
 ### Accessibility
 
 Technology should work for everyone — not only smartphone users.
