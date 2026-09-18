@@ -5,9 +5,7 @@ Obi's long-term vision is
 * rkflow
 * [ ] Job completion confirmation
 
-### Phase 2 — Marketplace
-
-* [ ] Ratings & reviews
+### reviews
 * [ ] Artisan dashboard
 * [ ] Customer dashboard
 * [ ] Dispute management
