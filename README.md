@@ -5,8 +5,7 @@ Obi's long-term vision is
 * rkflow
 * [ 
 * ashboard
-* [ ] Customer dashboard
-* [ ] Dispute management
+anagement
 * [ ] Notifications
 * [ ] Earnings management
 * [ ] Marketplace analytics
