@@ -3,8 +3,7 @@ Obi's long-term vision is to become a **trusted digital
 * 
 * Emergency servequests
 
-omer flow
-* [ ] Artisan registration
+egistration
 * [ ] Artisan verification
 * [ ] Service categories
 * [ ] District-based matching
