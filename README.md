@@ -2,9 +2,7 @@
 Obi's long-term vision is 
 * Emergency 
 * [ ]  categories
-* [  matching
-
-* [ ] Escrow workflow
+* rkflow
 * [ ] Job completion confirmation
 
 ### Phase 2 — Marketplace
