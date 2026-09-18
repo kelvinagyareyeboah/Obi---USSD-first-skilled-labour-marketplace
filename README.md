@@ -1,8 +1,7 @@
 
 Obi's long-term vision is 
 * Emergency 
-* [ ]  categories
-* rkflow
+
 * [ 
 * ashboard
 anagement
