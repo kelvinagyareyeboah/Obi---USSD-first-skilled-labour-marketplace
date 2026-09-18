@@ -1,8 +1,6 @@
 
 Obi's long-term vision is 
-* Emergency 
-y stack can evolve, 
-### Accessibility
+* 
 
 Technology should work for everyone — not only smartphone users.
 
