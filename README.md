@@ -3,6 +3,5 @@
 ---
 
 ##
-**Find skillelp. Anywhere. Without the intern
-
+**Find skillelp. Anywhere. Without the in
 > **Dial.. Get it done. 
