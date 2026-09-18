@@ -1,8 +1,6 @@
 
 Obi's long-term vision is 
-* Emergency servequests
-
-egistration
+* Emergency 
 * [ ] Artisan verification
 * [ ] Service categories
 * [ ] District-based matching
