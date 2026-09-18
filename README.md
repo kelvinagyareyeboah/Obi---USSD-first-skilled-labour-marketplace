@@ -3,9 +3,7 @@ Obi's long-term vision is
 * Emergency 
 * ashboard
 an
-* [ ] 
-### Phase 3 —
-* [ ces
+* 
 * [ ] Business accounts
 * [ ] 
 The exact technology stack can evolve, but Obi's architecture can be built around:
