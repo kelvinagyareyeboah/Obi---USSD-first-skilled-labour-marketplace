@@ -1,2 +1,2 @@
-Obi  to araot
+Obi  to ara
 
