@@ -1,2 +1,2 @@
 Obi  to araot
-phoequired.cst
+phoequired.
