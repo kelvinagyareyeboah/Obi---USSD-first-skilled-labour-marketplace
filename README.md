@@ -1,5 +1,4 @@
- artisans — plumbers, electricians, carpenters, tailors, and more — without requiring a smartphone, mobile app, or internet connection.
-
+ artisans 
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan cault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 2. 🔧 **Selects the type of serviceMillions of people rely on ski
