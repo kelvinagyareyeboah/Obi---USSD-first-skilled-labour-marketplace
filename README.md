@@ -6,9 +6,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Plumbing
 * Electr* And mBut the current process is### For cu
 * Unclear* Reliance on personal referrals
-* Risk of paying before work is completed
-* Internet and smartphone requirements exclude many people
-
+* Risk of paying before work is co
 ### For artisans
 
 * Finding customers is inconsistent
