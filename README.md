@@ -9,8 +9,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 8. 💵 **Payment
 
 ## 🎯 The Problem
-
-Millions of people rely on skilled artisans for everyday services:
+Millions of people rely on skilled artisans fo:
 
 * Plumbing
 * Electrical work
