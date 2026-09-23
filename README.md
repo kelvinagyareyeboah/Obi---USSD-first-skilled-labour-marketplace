@@ -5,10 +5,7 @@
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 
-Obi bridges the gap.
-
-A customer simply:
-
+Obi brid
 1. 📞 **Dials the Obi USSD code**
 2. 🔧 **Selects the type of service they need**
 3. 📍 **Selects their district**
