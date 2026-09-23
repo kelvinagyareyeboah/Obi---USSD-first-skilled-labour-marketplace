@@ -6,7 +6,7 @@
 Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 2. 🔧 **Selects the type of service they need**
 3. 📍 **Selects 
-4. 💰 **Pays a deposit**
+4. 💰 *
 5. 🔒 **Moolre holds the deposit in7. ✅ **The job is completed**
 8. 💵 **Payment is released**
 
