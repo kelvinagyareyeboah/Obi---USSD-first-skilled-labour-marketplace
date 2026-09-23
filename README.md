@@ -7,9 +7,7 @@ Finding a reliable artisan can be difficult. Customers often depend on word-of-m
 2. 🔧 **Selects the type of service they need**
 3. 📍 **Selects their district**
 4. 💰 **Pays a deposit**
-5. 🔒 **Moolre holds the deposit in escrow**
-6. 👷 **A verified artisan is matched to the job**
-7. ✅ **The job is completed**
+5. 🔒 **Moolre holds the deposit in7. ✅ **The job is completed**
 8. 💵 **Payment is released**
 
 The entire experience can happen through a basic mobile phone.
