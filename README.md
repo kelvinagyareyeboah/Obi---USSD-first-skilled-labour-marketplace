@@ -1,4 +1,4 @@
-illed artisans in Ghana
+isans in Ghana
 
 **Obi** connects customers with verified skilled artisans — plumbers, electricians, carpenters, tailors, and more — without requiring a smartphone, mobile app, or internet connection.
 
