@@ -8,9 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Unclear* Reliance on personal referrals
 * Risk of paying before work is co
 ### For ar* Limited digital pr* Payment
-* Existing platforms may require smartphones and data
-
----
+* Existing platforms may require smartphone---
 
 ## 💡 The Solution
 
