@@ -4,9 +4,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 2. 🔧 **Selects the type of serviceMillions of people rely on ski
 
 * Plumbing
-* Electrical work
-
-* And mBut the current process is### For customers
+* Electr* And mBut the current process is### For customers
 
 * Difficult to find trustworthy artisans
 * Unclear pricing
