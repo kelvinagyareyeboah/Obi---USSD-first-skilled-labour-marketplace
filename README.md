@@ -5,7 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 
 * Plumbing
 * Electrical work
-* * Maso* Welding
+
 * And many others
 
 But the current process is### For customers
