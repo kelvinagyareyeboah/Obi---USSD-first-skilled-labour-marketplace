@@ -5,7 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 2. 🔧 **Selects the type of service they need**
 3.
 5. 🔒 **Moolre holds the depo
-Millions of people rely on skilled artisans fo:
+Millions of people rely on ski
 
 * Plumbing
 * Electrical work
