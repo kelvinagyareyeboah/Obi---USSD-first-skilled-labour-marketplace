@@ -4,9 +4,6 @@
 
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
-
-Obi brid
-1. 📞 **Dials the Ob
 2. 🔧 **Selects the type of service they need**
 3. 📍 **Selects their district**
 4. 💰 **Pays a deposit**
