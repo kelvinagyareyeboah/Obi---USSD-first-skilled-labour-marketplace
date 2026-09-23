@@ -8,7 +8,7 @@ Finding a reliable artisan can be difficult. Customers often depend on word-of-m
 5. 🔒 **Moolre holds the deposit in7. ✅ **The job 
 8. 💵 **Payment is released**
 
-The entire experience can happen
+The entire experi
 
 ---
 
