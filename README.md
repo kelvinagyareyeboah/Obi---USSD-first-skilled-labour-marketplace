@@ -7,7 +7,7 @@
 
 ---
 
-## 🚀 What is Obi?
+## 🚀 Wh
 
 Obi is a **USSD-first service marketplace** built for the realities of everyday life in Ghana.
 
