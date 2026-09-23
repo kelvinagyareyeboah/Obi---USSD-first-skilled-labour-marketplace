@@ -6,9 +6,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 3. 📍 **Selects 
 4. 💰 *
 5. 🔒 **Moolre holds the deposit in7. ✅ **The job 
-8. 💵 **Payment is released**
-
-
+8. 💵 **Payment
 
 ## 🎯 The Problem
 
