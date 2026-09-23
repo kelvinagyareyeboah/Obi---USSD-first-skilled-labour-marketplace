@@ -6,9 +6,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Plumbing
 * Electrical work
 
-* And many others
-
-But the current process is### For customers
+* And mBut the current process is### For customers
 
 * Difficult to find trustworthy artisans
 * Unclear pricing
