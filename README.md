@@ -1,6 +1,4 @@
-
-
-**Obi** connects customers with verified skilled artisans — plumbers, electricians, carpenters, tailors, and more — without requiring a smartphone, mobile app, or internet connection.
+cts customers with verified skilled artisans — plumbers, electricians, carpenters, tailors, and more — without requiring a smartphone, mobile app, or internet connection.
 
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
