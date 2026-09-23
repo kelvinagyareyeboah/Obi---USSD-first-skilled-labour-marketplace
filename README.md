@@ -1,7 +1,7 @@
 rs with verified skilled artisans — plumbers, electricians, carpenters, tailors, and more — without requiring a smartphone, mobile app, or internet connection.
 
 > **No app. No internet. No smartphone required. Just dial, choos
-Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
+Finding a reliable artisan cault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 2. 🔧 **Selects the type of service they need**
 3. 📍 **Selects 
 4. 💰 *
