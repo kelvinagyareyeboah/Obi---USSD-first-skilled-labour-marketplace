@@ -5,11 +5,6 @@
 
 > **No app. No internet. No smartphone required. Just dial, choose, and get the job done.**
 
----
-
-## 🚀 Wh
-
-Obi is a **USSD-first service marketplace** built for the realities of everyday life in Ghana.
 
 Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 
