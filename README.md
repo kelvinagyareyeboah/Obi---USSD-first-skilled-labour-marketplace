@@ -3,8 +3,7 @@ rs with vkilled artisans — plumbers, electricians, carpenters, tailors, and mo
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan cault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 2. 🔧 **Selects the type of service they need**
-3. 📍 **Selects 
-4. 💰 *
+3.
 5. 🔒 **Moolre holds the deposit in
 ## 🎯 The Problem
 Millions of people rely on skilled artisans fo:
