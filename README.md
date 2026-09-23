@@ -7,9 +7,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Electr* And mBut the current process is### For customers
 
 * Difficult to find trustworthy artisans
-* Unclear pricing
-* Limited accountability
-* Reliance on personal referrals
+* Unclear* Reliance on personal referrals
 * Risk of paying before work is completed
 * Internet and smartphone requirements exclude many people
 
