@@ -5,9 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 2. 🔧 **Selects the type of service they need**
 3. 📍 **Selects 
 4. 💰 *
-5. 🔒 **Moolre holds the deposit in7
-8. 💵 **Payment
-
+5. 🔒 **Moolre holds the deposit in
 ## 🎯 The Problem
 Millions of people rely on skilled artisans fo:
 
