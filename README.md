@@ -10,9 +10,7 @@ Millions of people rely on skilled artisans fo:
 
 * Plumbing
 * Electrical work
-* Carpentry
-* Tailoring
-* Masonry
+* * Masonry
 * Painting
 * Appliance repair
 * Welding
