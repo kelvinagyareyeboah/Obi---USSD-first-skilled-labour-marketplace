@@ -9,7 +9,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Risk of paying before work is co
 ### For ar* Limited digital presence
 * Difficult to build trust with new customers
-* Payments can be uncertain
+* Payment
 * Existing platforms may require smartphones and data
 
 ---
