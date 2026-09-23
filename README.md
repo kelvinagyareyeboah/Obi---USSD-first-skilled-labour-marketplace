@@ -5,7 +5,7 @@
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan can be difficult. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 2. 🔧 **Selects the type of service they need**
-3. 📍 **Selects their district**
+3. 📍 **Selects 
 4. 💰 **Pays a deposit**
 5. 🔒 **Moolre holds the deposit in7. ✅ **The job is completed**
 8. 💵 **Payment is released**
