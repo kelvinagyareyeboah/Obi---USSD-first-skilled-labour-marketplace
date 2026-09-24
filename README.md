@@ -5,8 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Electr* And mBut the current process is### For cu
 * Unclear* Reliance on persoThat means customers* ❌ A smartphone
 * ❌ Mobi
-* ❌ An internet connection
-* ❌ A
+* ❌ An int
 They only need a mobile ph
 
 Example:
