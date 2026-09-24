@@ -9,9 +9,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Risk of p
 ### For
 * Existing platforms
-## 💡 The Sol
-Obi creates a simple, where **trust and access are built into the transaction**.
-
+##
 ### Customer journey
 
 ```text
