@@ -7,10 +7,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 Moolre Escrow
    │
    ▼
-Match Verified Artisan
-   │
-   ▼
-Job Completed
+Match Verif
    │
    ▼
 Confirm Completion
