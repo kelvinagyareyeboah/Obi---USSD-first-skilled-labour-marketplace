@@ -9,7 +9,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * ❌ An app download
 * ❌ An account on a traditional marketplace
 
-They only need a mobile phone capable of dialing USSD.
+They only need a mobile phone capable of d
 
 Example:
 
