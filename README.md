@@ -7,7 +7,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * ❌ Mobi
 * ❌ An internet connection
 * ❌ An app download
-* ❌ An account on a traditional marketplace
+* ❌ An account on a 
 
 They only need a mobile phone capable of d
 
