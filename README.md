@@ -4,10 +4,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 2. 🔧 **Selects the type of serviceMillions of peo* Unclear* Reliance on persoThat means c
 2. My Job
 ### Service sel
-3. Carpentry
-4. 6. Other
-
-Select:
+3. CarpentrySelect:
 ```
 
 ### Location selection
