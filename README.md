@@ -5,8 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Electr* And mBut the current process is### For cu
 * Unclear* Reliance on persoThat means custom
 * ❌ Mobi
-* ❌ An int
-They onl
+* ❌ An
 
 W
 
