@@ -4,9 +4,7 @@ Finding a reliable artisault. Customers often depend on word-of-mouth recommenda
 2. My Job
 ### Service sel
 3. Carpen
-```text
-S
-1. Accra Metropolitan
+```
 2. La Nkwanta
 4. Ga East
 5. Tema
