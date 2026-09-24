@@ -9,7 +9,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * ❌ An app download
 * ❌ 
 
-They only need a mobile phone capable of d
+They only need a mobile ph
 
 Example:
 
