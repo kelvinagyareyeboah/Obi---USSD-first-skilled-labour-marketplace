@@ -8,9 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * ❌ An int
 They only need a mobile ph
 
-Example:
-
-```text
+Exam
 *XXX#
 
 Welcome to Obi
