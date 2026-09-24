@@ -6,13 +6,8 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Unclear* Reliance on personal re
 Moolre Escrow
    │
-   ▼
-Match Verif
 
-   │
-   ▼
-Release Payment
-```
+Relea
 
 ---
 
