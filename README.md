@@ -8,9 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 ### For
 * Existi
 ### 
-   │
-   ▼
-Select Dis
+ 
    │
    ▼
 Describe / Confirm Job
