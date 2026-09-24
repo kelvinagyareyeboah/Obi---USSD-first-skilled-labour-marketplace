@@ -8,8 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 Select your district:
 
 1. Accra Metropolitan
-2. La Nkwantanang
-3. Ayawaso West
+2. La Nkwanta
 4. Ga East
 5. Tema
 6. Other
