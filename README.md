@@ -6,7 +6,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Unclear* Reliance on persoThat means customers* ❌ A smartphone
 * ❌ Mobi
 * ❌ An int
-They only need *XXX#
+They onl
 
 W
 
