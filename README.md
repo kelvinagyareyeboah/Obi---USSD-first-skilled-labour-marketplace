@@ -8,9 +8,7 @@ Moolre Escrow
    │
    ▼
 Match Verif
-   │
-   ▼
-Confirm Completion
+
    │
    ▼
 Release Payment
