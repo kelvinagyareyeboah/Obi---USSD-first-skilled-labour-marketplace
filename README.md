@@ -7,10 +7,8 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 Re
 ## 📱 s
 
-That means customers don't need:
-
-* ❌ A smartphone
-* ❌ Mobile data
+That means customers* ❌ A smartphone
+* ❌ Mobi
 * ❌ An internet connection
 * ❌ An app download
 * ❌ An account on a traditional marketplace
