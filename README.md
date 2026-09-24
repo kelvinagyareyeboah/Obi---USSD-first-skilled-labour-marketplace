@@ -5,11 +5,7 @@ Finding a reliable artisault. Customers often depend on word-of-mouth recommenda
 3. Carpen
 ```
 2. La Nkwanta
-4. Ga East
-5.
-Select:
-```
-
+4. Ga
 ---
 
 ## 🔒 Payments & Escrow
