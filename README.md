@@ -7,8 +7,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 
 ``
 
-1. Plumbing
-2. Electrical
+
 3. Carpentry
 4. Tailoring
 5. Painting
