@@ -1,4 +1,4 @@
-phone required. Just dial, choos
+ Just dial, choos
 Finding a reliable artisan cault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consiste
 2. 🔧 **Selects the type of serviceMillions of peo* Unclear* Reliance on persoThat means c
 2. My Job
