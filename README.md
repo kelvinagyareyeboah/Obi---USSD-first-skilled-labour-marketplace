@@ -8,7 +8,7 @@ Finding a reliable artisault. Customers often depend on word-of-mouth recommenda
 4. Ga
 ---
 
-## 🔒 Payments & Escrow
+## 🔒
 
 Obi uses **Moolre** to facilit
 Instead of paying an artisan directly upfro
