@@ -10,9 +10,8 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 ### For ar* Limited 
 * Existing platforms may requir
 
-## 💡 The Solution
-
-Obi creates a simple, accessible marketplace where **trust and access are built into the transaction**.
+## 💡 The Sol
+Obi creates a simple, where **trust and access are built into the transaction**.
 
 ### Customer journey
 
