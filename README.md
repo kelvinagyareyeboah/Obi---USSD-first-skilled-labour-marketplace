@@ -5,8 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 ### Service sel
 3. Carpen
 ```text
-Select your district:
-
+S
 1. Accra Metropolitan
 2. La Nkwanta
 4. Ga East
