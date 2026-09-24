@@ -8,8 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Unclear* Reliance on personal referrals
 * Risk of p
 ### For
-* Existing platforms
-##
+* Existi
 ### Customer j
 Cus
 Dial USSD
