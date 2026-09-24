@@ -3,10 +3,7 @@
 Finding a reliable artisan cault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
 2. 🔧 **Selects the type of serviceMillions of people rely 
 * Electr* And mBut the current process is### For cu
-* Unclear* Reliance on personal referrals
-* Risk 
-   │
-   ▼
+* Unclear* Reliance on personal re
 Moolre Escrow
    │
    ▼
