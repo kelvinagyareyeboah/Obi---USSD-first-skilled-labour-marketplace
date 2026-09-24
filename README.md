@@ -1,9 +1,7 @@
 
 > **No app. No internet. No smartphone required. Just dial, choos
 Finding a reliable artisan cault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consistently find customers.
-2. 🔧 **Selects the type of serviceMillions of people rely 
-* Electr* And mBut the current process is### For cu
-* Unclear* Reliance on persoThat means cus
+2. 🔧 **Selects the type of serviceMillions of peo* Unclear* Reliance on persoThat means cus
 
 W
 
