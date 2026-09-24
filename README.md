@@ -5,9 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 2. My Job
 ### Service sel
 3. Carpentry
-4. Tailoring
-5. Painting
-6. Other
+4. 6. Other
 
 Select:
 ```
