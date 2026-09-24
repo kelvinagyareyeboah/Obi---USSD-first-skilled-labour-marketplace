@@ -8,7 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * ❌ An int
 They only need *XXX#
 
-Welcome to Obi
+W
 
 1. Find an Artisan
 2. My Jobs
