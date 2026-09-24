@@ -7,8 +7,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 3. CarpentrySelect:
 ```
 
-### Location selection
-
+### Lo
 ```text
 Select your district:
 
