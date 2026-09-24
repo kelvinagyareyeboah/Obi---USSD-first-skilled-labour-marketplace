@@ -10,9 +10,8 @@ Finding a reliable artisault. Customers often depend on word-of-mouth recommenda
 
 ## 🔒 Payments & Escrow
 
-Obi uses **Moolre** to facilitate payment and escrow.
-
-Instead of paying an artisan directly upfront:
+Obi uses **Moolre** to facilit
+Instead of paying an artisan directly upfro
 
 ```text
 Customer
