@@ -5,10 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Electr* And mBut the current process is### For cu
 * Unclear* Reliance on personal referrals
 * Risk of p
-### For
-* Existi
-### 
- 
+###
    │
    ▼
 Describe / Confirm Job
