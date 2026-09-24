@@ -8,8 +8,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Unclear* Reliance on personal referrals
 * Risk of paying before work is co
 ### For ar* Limited 
-* Existing platforms may requir
-
+* Existing platforms
 ## 💡 The Sol
 Obi creates a simple, where **trust and access are built into the transaction**.
 
