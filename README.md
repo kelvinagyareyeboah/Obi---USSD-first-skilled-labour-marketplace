@@ -3,10 +3,7 @@ Finding a reliable artisault. Customers often depend on word-of-mouth recommenda
 2. 🔧 **Selects the type of serviceMillions of peo* Unclear* Reliance on persoThat
 ### Service se
 Obi uses **Moolre** to facilit
-Instead of paying an artisan directly upfro
-
-```text
-Customer
+Instead of paying an artisan diCustomer
    │
    │ Deposit
    ▼
