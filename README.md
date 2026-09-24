@@ -10,9 +10,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 ### For
 * Existing platforms
 ##
-### Customer journey
-
-```text
+### Customer j
 Customer
    │
    ▼
