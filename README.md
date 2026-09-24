@@ -7,13 +7,8 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 Moolre Escrow
    │
 
-Relea
-
----
-
-## 📱 USSD-First
-
-Obi is designed around **USSD rather than a mobile application**.
+Re
+## 📱 s
 
 That means customers don't need:
 
