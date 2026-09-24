@@ -7,9 +7,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 * Risk of p
 ### For
 * Existi
-### Customer j
-Cus
-Dial USSD
+### Custome
    │
    ▼
 Select Service
