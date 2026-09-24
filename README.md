@@ -5,8 +5,7 @@ Finding a reliable artisan cault. Customers often depend on word-of-mouth recomm
 2. My Job
 ### Service selection
 
-```text
-Select a service:
+``
 
 1. Plumbing
 2. Electrical
