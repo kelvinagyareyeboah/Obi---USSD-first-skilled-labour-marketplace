@@ -1,5 +1,5 @@
  Just d
-Finding a reliable artisault. Customers often depend on word-of-mouth recommendations, while skilled artisans struggle to consiste
+Finding a reliable artisault. Customers often depend on word-of-mouth lled artisans struggle to consiste
 2. 🔧 **Selects the type of serviceMillions of peo* Unclear* Reliance on persoThat
 ### Service se
 Obi uses **Moolre** to facilit
