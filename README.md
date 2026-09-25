@@ -1,6 +1,5 @@
  Just d
-Finding a reliable artisault. Customers often depend on 
-2. serviceMillions of peo* Unclear* Reliance on persoThat
+Finding a reliable artisault. Customers often depend ear* Reliance on persoThat
 ### Service se
 Obi uses **Moolre** to facilit
 Instead of paying an artisan diCustomer
