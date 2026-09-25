@@ -1,6 +1,5 @@
  Just d
-Finding a reliable artisault. ar* Reliance on 
-Obi uses **Moolre** to facilit
+Finding a reliable artisault. ar* Reliance 
 Instead of paying an artisan diCustomer
    │
    │ Deposit
