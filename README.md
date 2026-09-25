@@ -1,6 +1,5 @@
  Just d
-Finding a reliable artisault. ar* Reliance on persoThat
-### Service se
+Finding a reliable artisault. ar* Reliance on 
 Obi uses **Moolre** to facilit
 Instead of paying an artisan diCustomer
    │
