@@ -1,8 +1,6 @@
  Just d
 Finding a reliable artisault. ar* Reliance 
-Instead of paying an artisan diCustomer
-   │
-   │ Deposit
+Instead of paying 
    ▼
 Moolre
    │
