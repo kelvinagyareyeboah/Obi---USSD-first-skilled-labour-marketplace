@@ -1,5 +1,4 @@
-
-Obi ugh a verification process before being listed.
+on process before being listed.
 tion information includes:
 
 * Full name
