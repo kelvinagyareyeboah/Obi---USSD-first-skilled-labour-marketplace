@@ -1,8 +1,7 @@
 
 ## 👷 Verified Artisans
 
-Obi 
-Artisans go through a verification process before being listed.
+Obi ugh a verification process before being listed.
 
 Potential verification information includes:
 
