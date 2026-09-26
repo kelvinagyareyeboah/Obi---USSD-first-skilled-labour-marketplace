@@ -1,8 +1,6 @@
 
 *r ration statu
-```text
-OBI ARTISAN
-
+``
 Name: Kwame A.
 Trade: Plumbing
 District: Accra Metropolitan
