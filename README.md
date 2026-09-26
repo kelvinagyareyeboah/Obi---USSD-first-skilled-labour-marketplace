@@ -1,8 +1,5 @@
 
-*r ration status
-
-Example artisan profile:
-
+*r ration statu
 ```text
 OBI ARTISAN
 
