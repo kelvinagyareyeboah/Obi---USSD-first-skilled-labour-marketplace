@@ -1,5 +1,4 @@
-
-* Cuscompleting work for a customer who cannot pay
+omer who cannot pay
 * Clearer payment process
 
 > **Note:** The exact escrow, settlement, refund, dispute, and fee flows should follow Moolre's supported capabilities and applicable Ghanaian payment regulations.
