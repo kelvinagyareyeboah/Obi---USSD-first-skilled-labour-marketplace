@@ -1,6 +1,3 @@
- escrow, sett
-
----
 
 ## 👷 Verified Artisans
 
