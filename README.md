@@ -1,5 +1,4 @@
 immed
-**For artisans**
 
 * Customer has alrea
 * Reduced risk of completing work for a customer who cannot pay
