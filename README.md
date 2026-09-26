@@ -1,7 +1,4 @@
-
-
-This creates a sa
-* Deposit isn't immediately handed to the abe tied to job completio
+immediately handed to the abe tied to job completio
 
 **For artisans**
 
