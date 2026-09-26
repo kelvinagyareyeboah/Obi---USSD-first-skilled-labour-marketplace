@@ -2,8 +2,7 @@
 ## 👷 Verified Artisans
 
 Obi ugh a verification process before being listed.
-
-Potential verification information includes:
+tion information includes:
 
 * Full name
 * Phone number
