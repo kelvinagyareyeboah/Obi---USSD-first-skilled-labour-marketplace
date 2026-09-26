@@ -1,10 +1,7 @@
 
 * District
 * Years of experience
-* Identification information
-* References
-* Work history
-* Customer ratings
+*r ratings
 * Verification status
 
 Example artisan profile:
