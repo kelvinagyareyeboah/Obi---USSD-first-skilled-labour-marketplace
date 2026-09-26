@@ -1,6 +1,4 @@
 
-## 👷 Verified Artisans
-
 Obi ugh a verification process before being listed.
 tion information includes:
 
