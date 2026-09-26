@@ -1,5 +1,4 @@
 
-category
 * District
 * Years of experience
 * Identification information
