@@ -4,8 +4,7 @@ Instead of paying
    ▼
 Moolre
    │
-   │ Locked in escrow
-   ▼
+   │ Locked in escr
 Obi Marketplace
       │
    │ Release
