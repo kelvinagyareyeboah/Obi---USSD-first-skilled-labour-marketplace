@@ -1,4 +1,4 @@
- escrow, settlement, refund, dispute, and fee flows should follow Moolre's supported capabilities and applicable Ghanaian payment regulations.
+ escrow, sett
 
 ---
 
