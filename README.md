@@ -1,7 +1,4 @@
 
-   ▼
-Moolre
-   │
    │ Locked in escr
 Obi Marketplace
       │
