@@ -1,5 +1,4 @@
-
-Finding a reliable artisault. ar* Reliance 
+artisault. ar* Reliance 
 Instead of paying 
    ▼
 Moolre
