@@ -1,9 +1,6 @@
 
    │ Locked in escr
-Obi Marketplace
-      │
-   │ Release
-   ▼
+Obi Marketpla
 Artisan
 ```
 
