@@ -1,6 +1,5 @@
 
-*r ratings
-* Verification status
+*r ration status
 
 Example artisan profile:
 
