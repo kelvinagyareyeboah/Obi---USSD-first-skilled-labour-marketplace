@@ -1,5 +1,4 @@
-immediately handed to the abe tied to job completio
-
+immed
 **For artisans**
 
 * Customer has alrea
