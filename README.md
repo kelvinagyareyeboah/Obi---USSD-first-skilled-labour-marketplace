@@ -1,8 +1,7 @@
 
 ## 👷 Verified Artisans
 
-Obi is not simply a directory of phone numbers.
-
+Obi 
 Artisans go through a verification process before being listed.
 
 Potential verification information includes:
