@@ -1,5 +1,4 @@
-on process before being listed.
-tion information includes:
+on process befudes:
 
 * Full name
 * Phone number
