@@ -2,10 +2,7 @@ scr
 Ob
 ```
 
-This creates a safer tra
-
-**For customers**
-
+This creates a sa
 * Deposit isn't immediately handed to the artisan
 * Payment can be tied to job completion
 * Creates accountability
