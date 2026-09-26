@@ -1,6 +1,5 @@
 scr
-Obi Marketpla
-Artisan
+Ob
 ```
 
 This creates a safer tra
