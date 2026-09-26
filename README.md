@@ -1,6 +1,4 @@
-on process befudes:
 
-* Full name
 * Phone number
 * Service category
 * District
