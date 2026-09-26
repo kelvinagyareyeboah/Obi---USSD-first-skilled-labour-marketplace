@@ -3,9 +3,7 @@ Obi Marketpla
 Artisan
 ```
 
-This creates a safer transactio
-
-### Why escrow?
+This creates a safer tra
 
 **For customers**
 
