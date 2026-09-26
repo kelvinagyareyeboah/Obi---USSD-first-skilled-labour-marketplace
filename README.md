@@ -7,11 +7,7 @@ Moolre
    │ Locked in escrow
    ▼
 Obi Marketplace
-   │
-   │ Job completed
-   ▼
-Customer confirms
-   │
+      │
    │ Release
    ▼
 Artisan
@@ -410,7 +406,7 @@ This project is currently proprietary unless otherwise specified.
 
 ---
 
-## 🌍 Vision
+## 
 
 > **Obi exists to make trusted skilled services accessible to anyone with a phone.**
 
