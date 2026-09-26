@@ -1,6 +1,5 @@
 
-* Phone number
-* Service category
+category
 * District
 * Years of experience
 * Identification information
