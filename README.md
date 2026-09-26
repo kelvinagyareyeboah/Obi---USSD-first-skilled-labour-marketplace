@@ -3,8 +3,7 @@ Ob
 ```
 
 This creates a sa
-* Deposit isn't immediately handed to the artisan
-* Payment can be tied to job completion
+* Deposit isn't immediately handed to the abe tied to job completion
 * Creates accountability
 
 **For artisans**
