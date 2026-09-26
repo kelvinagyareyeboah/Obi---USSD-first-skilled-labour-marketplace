@@ -1,6 +1,4 @@
 
-* District
-* Years of experience
 *r ratings
 * Verification status
 
