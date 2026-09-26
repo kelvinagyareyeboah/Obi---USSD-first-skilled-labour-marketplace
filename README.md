@@ -1,4 +1,3 @@
-immed
 
 * Cuscompleting work for a customer who cannot pay
 * Clearer payment process
