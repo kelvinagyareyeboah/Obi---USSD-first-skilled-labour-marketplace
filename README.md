@@ -7,7 +7,7 @@ This creates a sa
 
 **For artisans**
 
-* Customer has already committed funds
+* Customer has alrea
 * Reduced risk of completing work for a customer who cannot pay
 * Clearer payment process
 
