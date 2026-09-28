@@ -6,7 +6,7 @@ Jobs
 * [x] District-based matching
 * [x] Deposit p* [x] Job tracking
 * [x] Artisan verification
-* [ ] Customer ratings
+      
 * [ ] Dispute management
 * [ ] SMS notifications
 
