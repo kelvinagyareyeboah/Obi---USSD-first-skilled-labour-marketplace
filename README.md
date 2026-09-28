@@ -3,9 +3,7 @@ District: Accra Metropolitan
 Experience: 8 years
 
 Verification: ✓ Verified
-Jobs completed: 47
-Ra
-
+Jobs 
 ### Customer
 
 * [x] USSD service discovery
