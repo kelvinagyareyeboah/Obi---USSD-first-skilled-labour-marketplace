@@ -6,8 +6,6 @@ Verification: ✓ V
 * [x] Deposit p* [x] Job track* [
 * [ ] District reg u
 * [ ] Cus
-### Platform
-
 * [ ] Artisan management
 * [ ] Job management
 * [ ] Payment management
