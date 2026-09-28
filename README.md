@@ -1,7 +1,6 @@
 
 
-Verification: ✓ Verified
-Jobs 
+Verification: ✓ V
 #* [x] Service category selection
 * [x] District-based matching
 * [x] Deposit p* [x] Job tracking
