@@ -8,8 +8,7 @@
 * [ ] Escrow management
 * [ ] Dispute res
 * [ ] Analytics
-* [ ] Fraud detection
-* [ ] Notifications
+* [ ] Fraud de
 
 ---
 
