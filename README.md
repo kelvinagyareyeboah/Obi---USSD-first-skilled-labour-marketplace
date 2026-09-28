@@ -5,7 +5,7 @@ Verification: ✓ V
 * [x] District-based matching
 * [x] Deposit p* [x] Job track* [ ] Identity verification
 * [ ] Service registration
-* [ ] District regis* [ ] Job status updates
+* [ ] District reg updates
 * [ ] Earnings tracking
 * [ ] Customer ratings
 * [ ] Withdrawal / settlement
