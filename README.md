@@ -4,9 +4,6 @@ Verification: ✓ V
 #* [x] Service category selection
 * [x] District-based matching
 * [x] Deposit p* [x] Job trackin
-      
-* [ ] Dispute manage
-* [ ] SMS 
 
 ### Artisan
 
