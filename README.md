@@ -6,8 +6,7 @@
       
 * [ ] Payment management
 * [ ] Escrow management
-* [ ] Dispute resolution
-* [ ] Admin dashboard
+* [ ] Dispute res
 * [ ] Analytics
 * [ ] Fraud detection
 * [ ] Notifications
