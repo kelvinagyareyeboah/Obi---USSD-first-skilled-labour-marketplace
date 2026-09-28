@@ -8,11 +8,7 @@ Experience: 8 years
 
 Verification: ✓ Verified
 Jobs completed: 47
-Rating: 4.8/5
-```
-
----
-
+Rating:
 ## 🏗️ Core Features
 
 ### Customer
