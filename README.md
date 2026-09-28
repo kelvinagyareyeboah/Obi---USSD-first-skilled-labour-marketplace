@@ -3,9 +3,8 @@
 Verification: ✓ V
 #* [x] Service category selection
 * [x] District-based matching
-* [x] Deposit p* [x] Job track* [
-      
-* [ ] Artisan management
+* [x] Deposit p* [x] Job tr
+* [ ] Artisan
 * [ ] Job management
 * [ ] Payment management
 * [ ] Escrow management
