@@ -4,11 +4,7 @@
     
 * [ ] Artisan
       
-* [ ] Payment management
-* [ ] Escrow managem
----
-
-## 🧱 Architecture
+* [ ] Payment manageme
 
 A possible Obi architecture:
 
