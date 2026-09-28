@@ -1,4 +1,4 @@
-Trade: Plumbing
+
 District: Accra Metropolitan
 Experience: 8 years
 
