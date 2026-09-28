@@ -8,7 +8,7 @@ Verification: ✓ V
 * [ ] District reg updates
     
 * [ ] Customer ratings
-* [ ] Withdrawal / settlement
+* [ ] 
 
 ### Platform
 
