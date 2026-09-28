@@ -3,8 +3,7 @@
 Verification: ✓ V
 #* [x] Service category selection
 * [x] District-based matching
-* [x] Deposit p* [x] Job track* [ ] Identity verifica
-* [ ] Service
+* [x] Deposit p* [x] Job track* [ ] Identity ve
 * [ ] District reg updates
     
 * [ ] Customer ratings
