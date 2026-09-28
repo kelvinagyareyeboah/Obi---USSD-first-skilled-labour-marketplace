@@ -3,7 +3,7 @@
 * [x] District-based matching
     
 * [ ] Artisan
-* [ ] Job management
+      
 * [ ] Payment management
 * [ ] Escrow management
 * [ ] Dispute resolution
