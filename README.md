@@ -5,10 +5,7 @@
 * [ ] Artisan
       
 * [ ] Payment management
-* [ ] Escrow management
-    
-* [ ] Analy
-
+* [ ] Escrow managem
 ---
 
 ## 🧱 Architecture
