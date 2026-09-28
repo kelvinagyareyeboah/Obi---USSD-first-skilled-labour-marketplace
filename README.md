@@ -10,9 +10,7 @@ Verification: ✓ V
 * [ ] Artisan onboarding
 * [ ] Identity verification
 * [ ] Service registration
-* [ ] District registration
-* [ ] Job acceptance
-* [ ] Job status updates
+* [ ] District regis* [ ] Job status updates
 * [ ] Earnings tracking
 * [ ] Customer ratings
 * [ ] Withdrawal / settlement
