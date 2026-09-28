@@ -5,9 +5,7 @@ Verification: ✓ V
 * [x] District-based matching
 * [x] Deposit p* [x] Job track* [
 * [ ] District reg u
-* [ ] Customer ratings
-* [ ] 
-
+* [ ] Cus
 ### Platform
 
 * [ ] Artisan management
