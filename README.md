@@ -3,12 +3,7 @@
 Verification: ✓ V
 #* [x] Service category selection
 * [x] District-based matching
-* [x] Deposit p* [x] Job trackin
-
-### Artisan
-
-* [ ] Artisan onboarding
-* [ ] Identity verification
+* [x] Deposit p* [x] Job track* [ ] Identity verification
 * [ ] Service registration
 * [ ] District regis* [ ] Job status updates
 * [ ] Earnings tracking
