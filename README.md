@@ -6,7 +6,7 @@ Verification: ✓ V
 * [x] Deposit p* [x] Job track* [ ] Identity verification
 * [ ] Service registration
 * [ ] District reg updates
-* [ ] Earnings tracking
+    
 * [ ] Customer ratings
 * [ ] Withdrawal / settlement
 
