@@ -6,8 +6,8 @@ Verification: ✓ V
 * [x] Deposit p* [x] Job tracking
 * [x] Artisan verification
       
-* [ ] Dispute management
-* [ ] SMS notifications
+* [ ] Dispute manage
+* [ ] SMS 
 
 ### Artisan
 
