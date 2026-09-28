@@ -1,7 +1,7 @@
 
 #* [x] Service category selection
 * [x] District-based matching
-* [x] Deposit p* [x] Job tr
+    
 * [ ] Artisan
 * [ ] Job management
 * [ ] Payment management
