@@ -1,5 +1,4 @@
-politan
-Experience: 8 years
+
 
 Verification: ✓ Verified
 Jobs 
