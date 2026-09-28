@@ -4,9 +4,7 @@ Verification: ✓ Verified
 Jobs 
 #* [x] Service category selection
 * [x] District-based matching
-* [x] Deposit payments
-* [x] Escrow-based transactions
-* [x] Job tracking
+* [x] Deposit p* [x] Job tracking
 * [x] Artisan verification
 * [ ] Customer ratings
 * [ ] Dispute management
