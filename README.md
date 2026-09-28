@@ -2,10 +2,7 @@
 
 Verification: ✓ Verified
 Jobs 
-### Customer
-
-* [x] USSD service discovery
-* [x] Service category selection
+#* [x] Service category selection
 * [x] District-based matching
 * [x] Deposit payments
 * [x] Escrow-based transactions
