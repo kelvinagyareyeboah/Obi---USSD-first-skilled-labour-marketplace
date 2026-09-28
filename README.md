@@ -6,7 +6,7 @@
       
 * [ ] Payment management
 * [ ] Escrow management
-* [ ] Dispute res
+    
 * [ ] Analy
 
 ---
