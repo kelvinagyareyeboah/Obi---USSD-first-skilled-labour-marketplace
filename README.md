@@ -7,8 +7,7 @@
 * [ ] Payment management
 * [ ] Escrow management
 * [ ] Dispute res
-* [ ] Analytics
-* [ ] Fraud de
+* [ ] Analy
 
 ---
 
