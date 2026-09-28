@@ -1,5 +1,4 @@
-
-District: Accra Metropolitan
+politan
 Experience: 8 years
 
 Verification: ✓ Verified
