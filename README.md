@@ -5,8 +5,7 @@
 * [ ] 
       
 * [ ] Payment m
-A possible Obi architecture:
-
+A possible Obi a
 ```text
                          ┌─────────────────┐
                          │    Customer     │
