@@ -4,8 +4,7 @@
     
 * [ ] 
       
-* [ ] Payment manageme
-
+* [ ] Payment m
 A possible Obi architecture:
 
 ```text
