@@ -2,9 +2,7 @@
 #* [x] Service category selection
 * [x] District-based matching
     
-* [ ] 
       
-* [ ] Payment m
 A possible Obi a
 ```text
                          ┌─────────────────┐
