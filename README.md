@@ -6,8 +6,7 @@
 
 ## 🛠️ Tech Stack
 
-The exact implementation can evolve, but the platform is designed around:
-
+The exact implementation can evolve, but the platform is designe
 | Layer              | Technology               |
 | ------------------ | ------------------------ |
 | Customer interface | USSD                     |
