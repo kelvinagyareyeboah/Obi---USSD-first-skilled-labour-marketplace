@@ -3,7 +3,7 @@
 * [x] District-based matching
     
       
-A possible Obi a
+A
 ```text
                          ┌─────────────────┐
                          │    Customer     │
