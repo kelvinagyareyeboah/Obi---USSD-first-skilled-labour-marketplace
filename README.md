@@ -3,9 +3,8 @@
                          
                                   │
                               │      Obi            │
-                    │ • Payments              │
-                    │ • Escrow                │
-                    │ • Notifications         │
+                    │ • Pa           │
+                    │ tions         │
                             │         │
                  ┌──────────┘         └──────────┐
                  ▼                               ▼
