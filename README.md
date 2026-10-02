@@ -13,9 +13,7 @@
                  ▼                               ▼
         ┌─────────────────┐             ┌─────────────────┐
         │     Moolre      │             │    Database     │
-        │ Payments/Escrow │             │                                                     │
-                                                ▼
-                                        ┌─────────────────┐
+        │ Payments/Escrow │             │                                                     
                                         │    Artisans     │
                                         │     Network     │
                                         └─────────────────┘
