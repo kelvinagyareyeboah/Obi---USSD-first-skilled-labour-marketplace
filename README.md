@@ -2,11 +2,9 @@
                     │ ───
 
 ---
-
 ## 🛠️ Tech ion can evolve, but the platform is designe
 | Layer              | Technology               |
-| ------------------ | ------------------------ |
-| Customer interface | USSD                     |
+| ------------------ | ------------------------ 
 | Payments           | Moolre                   |
 | Backend            | TBD                      |
 | Database           | TBD                      |
