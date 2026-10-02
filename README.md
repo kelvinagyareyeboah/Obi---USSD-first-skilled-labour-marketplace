@@ -2,10 +2,9 @@
         
                          ┌─────────────────┐
                          │   USSD Gateway  │
-                         └────────┬────────┘
+      └────────┬────────┘
                                   │
-                                            │      Obi Backend        │
-                    │                               │ • Matching              │
+                                            │      Obi            │
                     │ • Payments              │
                     │ • Escrow                │
                     │ • Notifications         │
