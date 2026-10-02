@@ -3,7 +3,7 @@
 
 ---
 ## evolve, but the platform is designe
-| Layer              | Technology               |
+     | Technology               |
 | ------------------ | ------------------------ 
 | Payments           | Moolre                   |
 | Backend            | TBD                      |
