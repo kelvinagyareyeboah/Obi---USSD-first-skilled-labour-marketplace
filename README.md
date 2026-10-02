@@ -1,8 +1,7 @@
 
 #* [x] Service category selec                         │    Customer     │
                          │  Basi       
-                                  │
-                                  ▼
+        
                          ┌─────────────────┐
                          │   USSD Gateway  │
                          └────────┬────────┘
