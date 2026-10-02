@@ -1,11 +1,6 @@
 
 #* [x] Service category selection
-* [x] District-based matching
-    
-      
-A
-```text
-                         ┌─────────────────┐
+* [x] District-based matchi
                          │    Customer     │
                          │  Basic Phone    │
                          └────────┬────────┘
