@@ -2,9 +2,7 @@
                     │ ───
 
 ---
-## evolve, but the platform is designe
-                    |
-| ------------------ | ------------------------ 
+## evolve, but the platform is  | ------------------------ 
 | Payments           | Moolre                   |
 | Backend            | TBD                      |
 | Database           | TBD                      |
