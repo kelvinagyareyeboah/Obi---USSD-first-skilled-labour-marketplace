@@ -2,9 +2,7 @@
 #* [x] Service category selection
 * [x] District-based matchi
                          │    Customer     │
-                         │  Basic Phone    │
-                         └──────
-                                 USSD
+                         │  Basi                                 USSD
                                   │
                                   ▼
                          ┌─────────────────┐
