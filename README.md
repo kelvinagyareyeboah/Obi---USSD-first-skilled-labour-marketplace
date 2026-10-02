@@ -3,8 +3,7 @@
 * [x] District-based matchi
                          │    Customer     │
                          │  Basic Phone    │
-                         └────────┬────────┘
-                                  │
+                         └──────
                                  USSD
                                   │
                                   ▼
