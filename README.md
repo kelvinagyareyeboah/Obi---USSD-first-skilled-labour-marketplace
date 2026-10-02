@@ -1,12 +1,9 @@
  Obi            
-                    │ ────┘
-```
+                    │ ───
 
 ---
 
-## 🛠️ Tech Stack
-
-The exact implementation can evolve, but the platform is designe
+## 🛠️ Tech ion can evolve, but the platform is designe
 | Layer              | Technology               |
 | ------------------ | ------------------------ |
 | Customer interface | USSD                     |
