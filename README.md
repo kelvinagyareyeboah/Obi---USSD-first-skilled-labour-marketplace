@@ -6,8 +6,7 @@
                     │ • 
                                         ▼
         ┌─────────────────┐             ┌─────────────────┐
-        │     Moolre      │             │    Database     │
-        │ Payments/Escrow │             │                                                     
+        │     Moolre      │             │     │             │                                                     
                                         │    Artisans     │
                                         │     Network     │
                                         └─────────────────┘
