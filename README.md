@@ -6,9 +6,7 @@
                                   │
                                             │      Obi Backend        │
                     │                         │
-                    │ • Users                 │
-                    │ • Artisans              │
-                    │ • Jobs                  │
+                    │ • Users                                  │ • Jobs                  │
                     │ • Matching              │
                     │ • Payments              │
                     │ • Escrow                │
