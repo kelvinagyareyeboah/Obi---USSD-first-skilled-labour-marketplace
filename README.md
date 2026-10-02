@@ -1,7 +1,5 @@
 
-#* [x] Service category selection
-* [x] District-based matchi
-                         │    Customer     │
+#* [x] Service category selec                         │    Customer     │
                          │  Basi       
                                   │
                                   ▼
