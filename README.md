@@ -2,7 +2,7 @@
                     │ ───
 
 ---
-## 🛠️ Tech ion can evolve, but the platform is designe
+## evolve, but the platform is designe
 | Layer              | Technology               |
 | ------------------ | ------------------------ 
 | Payments           | Moolre                   |
