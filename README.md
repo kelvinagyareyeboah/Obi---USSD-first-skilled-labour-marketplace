@@ -4,9 +4,7 @@
                          │   USSD Gateway  │
                          └────────┬────────┘
                                   │
-                                  ▼
-                    ┌─────────────────────────┐
-                    │      Obi Backend        │
+                                            │      Obi Backend        │
                     │                         │
                     │ • Users                 │
                     │ • Artisans              │
