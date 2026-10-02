@@ -5,9 +5,7 @@
                          └────────┬────────┘
                                   │
                                             │      Obi Backend        │
-                    │                         │
-                    │ • Users                                  │ • Jobs                  │
-                    │ • Matching              │
+                    │                               │ • Matching              │
                     │ • Payments              │
                     │ • Escrow                │
                     │ • Notifications         │
