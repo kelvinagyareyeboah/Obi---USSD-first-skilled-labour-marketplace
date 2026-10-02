@@ -1,11 +1,7 @@
-                         │  Basi       
-        
-                         
-                                  │
-                              │      Obi            
+ Obi            
                     │ • 
                                            │    Artisans     │
-                                        │     Network     │
+                                        
                                         └─────────────────┘
 ```
 
