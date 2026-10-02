@@ -1,10 +1,8 @@
                          │  Basi       
         
-                         ┌─────────────────┐
-                         │   USSD Gateway  │
-      └────────┬────────┘
+                         
                                   │
-                                            │      Obi            │
+                              │      Obi            │
                     │ • Payments              │
                     │ • Escrow                │
                     │ • Notifications         │
