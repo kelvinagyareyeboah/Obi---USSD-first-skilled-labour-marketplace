@@ -8,12 +8,7 @@
 │  
 │   
 ├── admin/
-│   └── dashboard/
-│
-├── tions/
-│   └── seeds/
-│
-├── tests/
+│   
 │
 ├── .env.example
 ├── README.md
