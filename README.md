@@ -1,15 +1,12 @@
 
 
 
-```
-
 ---
 
 ## 
 
 The platform should support:
-* Artisan verification
-* ords
+* 
 * Escrow-based payments
 * Customer confirmation
 * Artisan ratings
