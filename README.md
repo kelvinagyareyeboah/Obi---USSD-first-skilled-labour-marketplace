@@ -2,11 +2,9 @@
 
 │   
 
-│   └── menus
+│   └── m
 
 │   ├── escrow/
-│   
-├── notifications/
 │  
 │   
 ├── admin/
