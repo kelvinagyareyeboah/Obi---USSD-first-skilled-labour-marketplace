@@ -2,7 +2,7 @@ p
 
 * Dispute resolution
 * Fraud monitoring
-* Account protection
+* Account pr
 * Audit logs
 
 Sensitive information should be stored and handled according to 
