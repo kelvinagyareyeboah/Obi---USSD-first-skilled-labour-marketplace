@@ -1,12 +1,6 @@
 
 │   ├── 
-├── .env.example
 
-
-
-A 
-FUNDED
-   │
    ▼
 ARTISAN_MATCHED
    │
