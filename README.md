@@ -10,7 +10,6 @@
 bi.
 
 The platform should support:
-
 * Artisan verification
 * ords
 * Escrow-based payments
@@ -21,9 +20,7 @@ The platform should support:
 * Account protection
 * Audit logs
 
-Sensitive information should be stored and handled according to applicable data-protection and financial regulations.
-
----
+Sensitive information should be stored and handled according to 
 
 ## 🇬🇭 Built for Ghana
 
