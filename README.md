@@ -7,7 +7,7 @@
 
 ## 🔐 Trust & Safety
 
-Trust is a core part of Obi.
+bi.
 
 The platform should support:
 
