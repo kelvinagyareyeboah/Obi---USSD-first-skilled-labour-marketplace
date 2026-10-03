@@ -4,7 +4,7 @@
  the platform is  | ------------------------ 
           | TBD                      |
 |       | REST / 
-| Admin interface    | Web                      |
+
 | Authentication     | Phone number + OTP / PIN |
 | Hosting            | TBD                      |
 
