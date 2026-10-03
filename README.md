@@ -7,8 +7,7 @@ p
 
 Sensitive information should be stored and handled according to 
 
-## 🇬🇭 Built for Ghana
-
+## 🇬🇭 
 Obi is designed around the way people already use mobile phones and mobile money in Ghana.
 
 The goal isn't to force everyone onto a smartphone.
