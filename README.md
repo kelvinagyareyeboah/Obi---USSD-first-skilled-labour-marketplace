@@ -1,8 +1,7 @@
  Obi            
                     │ ───
 
- the platform is  | ------------------------ 
-          
+ the platform 
 umber |
 | Hosting            | TBD                      |
 
