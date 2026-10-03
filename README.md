@@ -3,8 +3,7 @@
 
 * Account 
 
-Sensitive information should be stored and handled according to 
-
+Sensitive information should be stored 
 ## 🇬🇭 
 Obi is designed around the le phones and mobile money in Ghana.
 
