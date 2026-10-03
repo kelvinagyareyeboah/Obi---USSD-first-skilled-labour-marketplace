@@ -4,7 +4,7 @@
 
 ## 📂 
 
-A potential project structure:
+A tructure:
 
 ```text
 obi/
