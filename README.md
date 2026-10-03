@@ -8,8 +8,7 @@
 │   
 ├── notifications/
 │  
-│   └── templates/
-│
+│   
 ├── admin/
 │   └── dashboard/
 │
