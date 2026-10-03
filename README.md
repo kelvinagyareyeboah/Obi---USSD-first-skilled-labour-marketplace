@@ -1,6 +1,6 @@
 pport:
 * 
-* Escrow-based payments
+* Escrow-bants
 
 * Artisan
 * Dispute resolution
