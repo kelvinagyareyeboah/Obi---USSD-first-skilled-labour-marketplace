@@ -3,7 +3,7 @@
 
 ---
 ## evolve, but the platform is  | ------------------------ 
-| Payments           | Moolre                   |
+    | Moolre                   |
 | Backend            | TBD                      |
 | Database           | TBD                      |
 | API                | REST / JSON              |
