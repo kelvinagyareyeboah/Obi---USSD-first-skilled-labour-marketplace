@@ -1,11 +1,4 @@
-
-
-
----
-
-## 
-
-The platform should support:
+pport:
 * 
 * Escrow-based payments
 * Customer confirmation
