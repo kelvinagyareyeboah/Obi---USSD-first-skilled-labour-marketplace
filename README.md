@@ -1,8 +1,6 @@
 
 PAYMENT_RELEASED
-```
-
-Possible exception states:
+es:
 
 ```text
 CANCELLED
