@@ -4,10 +4,7 @@
 
 
 
-A job can move 
-DEING
-   │
-   ▼
+A 
 FUNDED
    │
    ▼
