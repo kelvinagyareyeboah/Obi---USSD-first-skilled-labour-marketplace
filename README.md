@@ -6,7 +6,7 @@
 ```text
 obi/
 ├── backend/
-│   ├── controllers/
+
 │   ├── services/
 │   ├── models/
 │   ├── routes/
