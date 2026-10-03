@@ -2,10 +2,7 @@
 
 ---
 
-## 📂 
-
-A tructure:
-
+## 
 ```text
 obi/
 ├── backend/
