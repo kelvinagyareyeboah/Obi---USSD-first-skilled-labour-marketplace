@@ -1,7 +1,5 @@
 pport:
 * 
-* Escrow-bants
-
 
 * Dispute resolution
 * Fraud monitoring
