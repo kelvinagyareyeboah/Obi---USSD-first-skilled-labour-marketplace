@@ -1,7 +1,6 @@
-p
 
 * Dispute resolution
-* Fraud m
+
 * Account pr
 * Audit logs
 
