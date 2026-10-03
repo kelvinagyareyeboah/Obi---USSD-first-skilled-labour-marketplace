@@ -1,9 +1,8 @@
  Obi            
                     │ ───
 
----
-## evolve, but the platform is  | ------------------------ 
-    | Moolre                   |
+ the platform is  | ------------------------ 
+    | Moolre                  |
 | Backend            | TBD                      |
 | Database           | TBD                      |
 | API                | REST / JSON              |
