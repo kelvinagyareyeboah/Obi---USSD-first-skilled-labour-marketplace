@@ -4,7 +4,6 @@
 
 ## 
 ```text
-obi/
 ├── backend/
 
 │   ├── services/
@@ -12,9 +11,7 @@ obi/
 │   ├── middleware/
 │   └── utils/
 │
-├── ussd/
-│   ├── flows/
-│   ├── handlers/
+
 │   └── menus/
 │
 ├── payments/
