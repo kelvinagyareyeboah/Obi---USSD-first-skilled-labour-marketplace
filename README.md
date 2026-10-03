@@ -1,9 +1,6 @@
     | TBD             
 
----
 
-## 
-```text
 ├── backend/
 
 │   ├── services/
