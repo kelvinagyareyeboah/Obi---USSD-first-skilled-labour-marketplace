@@ -2,12 +2,7 @@
 │   ├── 
 
    ▼
-ARTISAN_MATCHED
-   │
 
-COMPLETED
-   
-   │
    ▼
 PAYMENT_RELEASED
 ```
