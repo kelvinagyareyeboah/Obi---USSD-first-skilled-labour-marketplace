@@ -11,11 +11,7 @@
 │   
 │
 ├── .env.example
-├── README.md
-└── package.json
-```
 
----
 
 ## 🔄 Job Lifecycle
 
