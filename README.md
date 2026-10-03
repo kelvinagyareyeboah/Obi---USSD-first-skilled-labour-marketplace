@@ -4,13 +4,7 @@
    ▼
 ARTISAN_MATCHED
    │
-   ▼
-ARTISAN_ACCEPTED
-   │
-   ▼
-IN_PROGRESS
-   │
-   ▼
+
 COMPLETED
    
    │
