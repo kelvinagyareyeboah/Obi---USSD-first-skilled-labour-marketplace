@@ -5,7 +5,7 @@
 
 │   ├── services/
 │   ├── 
-│   ├── middleware/
+│   ├── /
 │   └── utils/
 │
 
