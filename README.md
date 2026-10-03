@@ -9,7 +9,7 @@ Sensitive information should be stored and handled according to
 ## 🇬🇭 
 Obi is designed around the way people already use mobile phones and mobile money in Ghana.
 
-The goal isn't to force everyone onto a smartphone.
+The  force everyone onto a smartphone.
 
 The goal is to make **access to trusted skilled services as simple as dialing a number**.
 
