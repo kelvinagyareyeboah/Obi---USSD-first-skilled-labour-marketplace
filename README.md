@@ -21,7 +21,7 @@ A job can move through the following states:
 CREATED
    │
    ▼
-DEPOSIT_PENDING
+DEING
    │
    ▼
 FUNDED
