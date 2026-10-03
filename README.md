@@ -2,8 +2,7 @@
                     │ ───
 
  the platform is  | ------------------------ 
-    | Moolre                  |
-| Backend            | TBD                      |
+          | TBD                      |
 | Database           | TBD                      |
 | API                | REST / JSON              |
 | Notifications      | SMS                      |
