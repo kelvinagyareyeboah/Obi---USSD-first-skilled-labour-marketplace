@@ -8,7 +8,6 @@
 ├── .env.example
 
 
-## 🔄 Job Lifecycle
 
 A job can move through the following states:
 
