@@ -2,9 +2,7 @@
                     │ ───
 
  the platform is  | ------------------------ 
-          | TBD                      |
-|       | REST / 
-
+          
 umber |
 | Hosting            | TBD                      |
 
