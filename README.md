@@ -10,8 +10,7 @@
 ├── admin/
 │   └── dashboard/
 │
-├── database/
-│   ├── migrations/
+├── tions/
 │   └── seeds/
 │
 ├── tests/
