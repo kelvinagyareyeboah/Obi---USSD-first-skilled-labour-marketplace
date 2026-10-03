@@ -12,9 +12,7 @@ IN_PROGRESS
    │
    ▼
 COMPLETED
-   │
-   ▼
-CUSTOMER_CONFIRMED
+   
    │
    ▼
 PAYMENT_RELEASED
