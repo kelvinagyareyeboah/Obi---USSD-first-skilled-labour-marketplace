@@ -2,7 +2,7 @@ pport:
 * 
 * Escrow-based payments
 
-* Artisan ratings
+* Artisan
 * Dispute resolution
 * Fraud monitoring
 * Account protection
