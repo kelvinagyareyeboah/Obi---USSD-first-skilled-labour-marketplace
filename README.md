@@ -5,9 +5,7 @@
 
 ---
 
-## 🔐 Trust & Safety
-
-bi.
+## 
 
 The platform should support:
 * Artisan verification
