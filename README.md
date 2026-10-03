@@ -2,7 +2,7 @@ pport:
 * 
 * Escrow-bants
 
-* Artisan
+
 * Dispute resolution
 * Fraud monitoring
 * Account protection
