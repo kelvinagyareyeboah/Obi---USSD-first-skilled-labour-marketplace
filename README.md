@@ -4,9 +4,7 @@
 
 
 
-A job can move through the following TED
-   │
-   ▼
+A job can move 
 DEING
    │
    ▼
