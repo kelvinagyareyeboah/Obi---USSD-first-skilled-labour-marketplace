@@ -3,8 +3,7 @@
 
  the platform is  | ------------------------ 
           | TBD                      |
-|       | REST / JSON              |
-| Notifications      | SMS                      |
+|       | REST / 
 | Admin interface    | Web                      |
 | Authentication     | Phone number + OTP / PIN |
 | Hosting            | TBD                      |
