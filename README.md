@@ -7,7 +7,7 @@
 │   ├── escrow/
 │   
 ├── notifications/
-│   ├── sms/
+│  
 │   └── templates/
 │
 ├── admin/
