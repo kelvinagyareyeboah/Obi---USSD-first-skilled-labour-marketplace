@@ -1,8 +1,4 @@
- Obi            
-                    │ ───
-
- 
-| Hosting            | TBD                      |
+    | TBD             
 
 ---
 
