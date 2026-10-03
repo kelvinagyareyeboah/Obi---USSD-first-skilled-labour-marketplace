@@ -1,8 +1,7 @@
 
 * 
 
-* Account pr
-* Audit logs
+* Account 
 
 Sensitive information should be stored and handled according to 
 
