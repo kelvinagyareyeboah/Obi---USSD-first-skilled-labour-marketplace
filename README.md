@@ -8,7 +8,7 @@ umber |
 
 ---
 
-## 📂 Project Structure
+## 📂 
 
 A potential project structure:
 
