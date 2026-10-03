@@ -6,7 +6,7 @@
 Sensitive information should be stored and handled according to 
 
 ## 🇬🇭 
-Obi is designed around the way people already use mobile phones and mobile money in Ghana.
+Obi is designed around the le phones and mobile money in Ghana.
 
 The  force everyone onto a smartphone.
 
