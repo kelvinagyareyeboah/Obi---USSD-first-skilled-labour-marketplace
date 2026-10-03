@@ -1,9 +1,4 @@
 
-│   ├── 
-
-   ▼
-
-   ▼
 PAYMENT_RELEASED
 ```
 
