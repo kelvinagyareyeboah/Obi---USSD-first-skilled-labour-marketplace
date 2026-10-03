@@ -12,7 +12,7 @@ bi.
 The platform should support:
 
 * Artisan verification
-* Transaction records
+* ords
 * Escrow-based payments
 * Customer confirmation
 * Artisan ratings
