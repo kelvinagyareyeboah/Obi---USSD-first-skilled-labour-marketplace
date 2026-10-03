@@ -1,6 +1,4 @@
 
-PAYMENT_RELEASED
-es:
 
 
 ```
