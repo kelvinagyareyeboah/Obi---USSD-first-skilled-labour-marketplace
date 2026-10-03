@@ -8,8 +8,7 @@ obi/
 ├── backend/
 
 │   ├── services/
-│   ├── models/
-│   ├── routes/
+│   ├── 
 │   ├── middleware/
 │   └── utils/
 │
