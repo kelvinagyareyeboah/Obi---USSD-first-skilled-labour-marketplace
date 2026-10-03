@@ -5,7 +5,7 @@
           | TBD                      |
 |       | REST / 
 
-| Authentication     | Phone number + OTP / PIN |
+umber + OTP / PIN |
 | Hosting            | TBD                      |
 
 ---
