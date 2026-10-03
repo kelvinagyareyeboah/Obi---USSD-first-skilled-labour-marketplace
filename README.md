@@ -4,10 +4,7 @@
 
 
 
-A job can move through the following states:
-
-```text
-CREATED
+A job can move through the following TED
    │
    ▼
 DEING
