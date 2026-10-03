@@ -2,11 +2,7 @@
 PAYMENT_RELEASED
 es:
 
-```text
-CANCELLED
-DISPUTED
-REFUNDED
-EXPIRED
+
 ```
 
 ---
