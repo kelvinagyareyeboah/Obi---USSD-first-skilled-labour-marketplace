@@ -1,7 +1,5 @@
 [ 
-* [ ] Service rict-based matching
-* [ ] 
-* [ ] 
+* 
 * [ ] Artisan  dashboard
 * [ ] Fraud detection
 * tifications
