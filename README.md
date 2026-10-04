@@ -8,7 +8,7 @@ oney in Ghana.
 
 The  force everyone onto a smartphone.
 
-The goal is to make **access to trusted skilled services as simple as dialing a number**.
+**access to trusted skilled services as simple as dialing a number**.
 
 ```text
                  OBI
