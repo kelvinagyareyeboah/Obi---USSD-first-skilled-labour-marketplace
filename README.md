@@ -5,9 +5,7 @@
 
 ion should be stored 
 oney in Gh
-The   skilled services as simple as dialing a number**.
-
-```text
+The   skilled services as simple as 
                  OBI
 
       Find trusted skilled help
