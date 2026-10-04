@@ -3,8 +3,7 @@
 * [ ] 
 * [ ] SMS notifications
 
-### Phase 2 — Trust & Operations
-
+### Phase 2 — 
 * [ ] Ratings and reviews
 * [ ] Dispute management
 * [ ] Artisan performance metrics
