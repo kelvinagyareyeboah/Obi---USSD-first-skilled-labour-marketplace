@@ -2,8 +2,7 @@
 * [ ] Service rict-based matching
 * [ ] 
 * [ ] 
-* [ ] Artisan performance metrics
-* [ ] Admin dashboard
+* [ ] Artisan  dashboard
 * [ ] Fraud detection
 * tifications
 * [ ] Better matching
