@@ -5,7 +5,7 @@
 * [ ] Artisan performance metrics
 * [ ] Admin dashboard
 * [ ] Fraud detection
-* [ ] Automated notifications
+* tifications
 * [ ] Better matching
 
 ### Phase 3 — Scale
