@@ -2,13 +2,13 @@
 * 
 
 * 
-         Dial 
+         D
 ## 🗺️ Roa
 ### Phase 
 * [ ] USSD customer flow
 * [ ] Customer n
 * [ ] ation
-* [ ] Artisan verification
+* [ ion
 * [ ] Service categories
 * [ ] District-based matching
 * [ ] Moolre payment integration
