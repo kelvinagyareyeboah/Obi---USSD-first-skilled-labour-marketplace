@@ -3,10 +3,8 @@
 
 * 
          Dial 
-## 🗺️ Roadmap
-
-### Phase 1 — MVP
-
+## 🗺️ Roa
+### Phase 
 * [ ] USSD customer flow
 * [ ] Customer registration
 * [ ] Artisan registration
