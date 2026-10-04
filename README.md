@@ -4,9 +4,7 @@
 * 
          Dial a code
               ↓
-       Choose 
-        Choose a district
-              ↓
+       
        Secure the deposit
               ↓
        Get the job done
