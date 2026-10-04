@@ -6,14 +6,14 @@
 ## 🗺️ Roa
 ### Phase 
 * [ ] USSD customer flow
-* [ ] Customer n
+* [ ] Custome
 * [ ] ation
 * [ ion
 * [ ] Service categories
 * [ ] District-based matching
 * [ ] Moolre payment integration
 * [ ] Deposit / escrow workflow
-* [ ] Basic job lifecycle
+* [ ] e
 * [ ] SMS notifications
 
 ### Phase 2 — Trust & Operations
