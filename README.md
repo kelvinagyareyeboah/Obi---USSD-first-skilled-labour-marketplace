@@ -6,7 +6,7 @@
 ## 🗺️ Roa
 ### Phase 
 * [ ] USSD customer flow
-* [ ] Customer registration
+* [ ] Customer n
 * [ ] Artisan registration
 * [ ] Artisan verification
 * [ ] Service categories
