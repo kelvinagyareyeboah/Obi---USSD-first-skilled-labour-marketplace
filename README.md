@@ -3,8 +3,7 @@
 * [ ] Service categories
 * [ ] District-based matching
 * [ ] Moolre payment integration
-ow workflow
-* [ ] e
+ow 
 * [ ] SMS notifications
 
 ### Phase 2 — Trust & Operations
