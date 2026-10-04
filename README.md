@@ -1,11 +1,7 @@
 
 * 
 
-* Account 
-
-ion shouldd 
-      Find trusted skilled help
-              ↓
+* 
          Dial a code
               ↓
        Choose 
