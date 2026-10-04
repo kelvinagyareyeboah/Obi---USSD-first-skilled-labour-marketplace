@@ -7,7 +7,7 @@
 ### Phase 
 * [ ] USSD customer flow
 * [ ] Customer n
-* [ ] Artisan registration
+* [ ] ation
 * [ ] Artisan verification
 * [ ] Service categories
 * [ ] District-based matching
