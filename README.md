@@ -4,8 +4,7 @@
 * Account 
 
 ion should be stored 
-## 🇬🇭 
-phones and mobile money in Ghana.
+oney in Ghana.
 
 The  force everyone onto a smartphone.
 
