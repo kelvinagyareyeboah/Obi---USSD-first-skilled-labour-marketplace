@@ -3,9 +3,7 @@
 * [ ] Artisan  dashboard
 * [ ] Fraud detection
 * tifications
-* [ ] Better matching
-
-### Phase 3 — Scale
+* [ ] 
 
 * [ ] More districts
 * [ ] More artisan categories
