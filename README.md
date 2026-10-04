@@ -1,7 +1,4 @@
-[ 
-* 
-* [ ] Artisan  dashboard
-* [ ] Fraud detection
+ud detection
 * tifications
 * [ ] 
 
