@@ -1,10 +1,7 @@
 [ 
 * [ ] Service rict-based matching
 * [ ] 
-* [ ] SMS notifications
-
-### Phase 2 — 
-gement
+* [ ] 
 * [ ] Artisan performance metrics
 * [ ] Admin dashboard
 * [ ] Fraud detection
