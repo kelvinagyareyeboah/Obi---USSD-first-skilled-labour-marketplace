@@ -5,7 +5,7 @@
 
 ion should be stored 
 ## 🇬🇭 
-Obi  around the le phones and mobile money in Ghana.
+phones and mobile money in Ghana.
 
 The  force everyone onto a smartphone.
 
