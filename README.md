@@ -3,8 +3,7 @@
 ## 🗺️ Roa
 ### Phase 
 * [ ] USSDflow
-* [ ] Custome
-* [ ] ation
+* 
 * [ ion
 * [ ] Service categories
 * [ ] District-based matching
