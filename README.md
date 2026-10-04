@@ -3,9 +3,7 @@
 
 * Account 
 
-ion should be stored 
-oney in Gh
-The   skilled services as simple as 
+ion shouldd s as simple as 
                  OBI
 
       Find trusted skilled help
