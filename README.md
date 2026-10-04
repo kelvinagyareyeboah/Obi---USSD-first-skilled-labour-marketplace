@@ -1,7 +1,5 @@
-
-* [ 
-* [ ] Service categories
-* [ ] District-based matching
+[ 
+* [ ] Service rict-based matching
 * [ ] 
 * [ ] SMS notifications
 
