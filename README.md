@@ -8,8 +8,7 @@ ion shouldd
               ↓
          Dial a code
               ↓
-       Choose a service
-              ↓
+       Choose 
         Choose a district
               ↓
        Secure the deposit
