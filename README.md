@@ -2,16 +2,7 @@
 * 
 
 * 
-         Dial a code
-              ↓
-       
-       Secure 
-              ↓
-       
-```
-
----
-
+         Dial 
 ## 🗺️ Roadmap
 
 ### Phase 1 — MVP
