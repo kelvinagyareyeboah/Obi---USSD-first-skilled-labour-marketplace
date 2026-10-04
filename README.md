@@ -5,7 +5,7 @@
 
 ion should be stored 
 ## 🇬🇭 
-Obi is designed around the le phones and mobile money in Ghana.
+Obi  around the le phones and mobile money in Ghana.
 
 The  force everyone onto a smartphone.
 
