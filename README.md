@@ -5,9 +5,9 @@
          Dial a code
               ↓
        
-       Secure the deposit
+       Secure 
               ↓
-       Get the job done
+       
 ```
 
 ---
