@@ -5,8 +5,7 @@
 
 ion should be stored 
 oney in Gh
-The  force 
-**access to trusted skilled services as simple as dialing a number**.
+The   skilled services as simple as dialing a number**.
 
 ```text
                  OBI
