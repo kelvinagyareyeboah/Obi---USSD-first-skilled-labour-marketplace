@@ -4,8 +4,7 @@
 * [ ] SMS notifications
 
 ### Phase 2 — 
-* [ ] Ratings and reviews
-* [ ] Dispute management
+gement
 * [ ] Artisan performance metrics
 * [ ] Admin dashboard
 * [ ] Fraud detection
