@@ -1,6 +1,5 @@
 
-1. Fork the repoia 
-
+1. Fork the
 4. 
 5. Commit 
 ```bash
