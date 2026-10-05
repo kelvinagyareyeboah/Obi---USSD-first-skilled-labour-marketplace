@@ -1,7 +1,4 @@
 t 
-```bash
-
-ronment Variables
 
 Create a `.env` file based on `.env.example`.
 
