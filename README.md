@@ -1,10 +1,9 @@
 ud detection
 * tifications
-* [ ] 
 
 * [ ] More districts
 * [ ] More artisan categories
-* [ ] Improved matching algorithms
+* ching algorithms
 * [ ] Business accounts
 * [ ] Repeat-service workflows
 * [ ] Optional web/mobile interfaces
