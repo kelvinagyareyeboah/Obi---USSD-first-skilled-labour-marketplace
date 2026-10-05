@@ -3,9 +3,7 @@
 
 ## 🤝 
 1. Fork the repoitory
-2. Create a feature brnc
-git eature
-
+2. Create a feature 
 
 4. Run te
 
