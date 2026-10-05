@@ -3,12 +3,9 @@
 
 ## 🤝 
 1. Fork the repoitory
-2. Create a feature 
+2. Create a 
 
-4. Run 
-
-```bash
-
+4. 
 5. Commit your changes
 
 ```bash
