@@ -5,11 +5,9 @@
 1. Fork the repoitory
 2. Create a feature 
 
-4. Run te
+4. Run 
 
 ```bash
-npm test
-```
 
 5. Commit your changes
 
