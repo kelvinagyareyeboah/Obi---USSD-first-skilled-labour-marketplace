@@ -1,5 +1,4 @@
-
-5. Commit 
+t 
 ```bash
 git eat: 
 6. Push your branch
