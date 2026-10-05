@@ -1,6 +1,5 @@
 
-1. Fork the repoi
-2. Create a 
+1. Fork the repoia 
 
 4. 
 5. Commit 
