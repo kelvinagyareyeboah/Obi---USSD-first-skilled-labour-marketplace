@@ -1,13 +1,7 @@
 t 
 ```bash
 
-
-
-
-7. Open a Pull Request
-
----
-
+7. 
 ## 🔑 Environment Variables
 
 Create a `.env` file based on `.env.example`.
