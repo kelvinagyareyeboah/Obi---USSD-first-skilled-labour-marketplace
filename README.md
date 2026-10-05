@@ -4,8 +4,7 @@
 ## 🤝 
 1. Fork the repository
 2. Create a feature branc
-git checkout -b feature/my-feature
-```
+git checkout e/my-feature
 
 3. Make your changes
 4. Run tests
