@@ -1,8 +1,4 @@
 
-* tifica
-* [ 
-* chi
-  
 * 
 
 ## 🤝 Contributing
