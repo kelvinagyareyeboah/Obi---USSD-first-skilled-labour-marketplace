@@ -1,7 +1,7 @@
 
 * tifica
 * [ 
-* ching algori
+* chi
 * [ ] Business
 * 
 
