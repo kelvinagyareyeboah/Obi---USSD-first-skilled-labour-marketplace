@@ -2,7 +2,7 @@
 * tifica
 * [ 
 * chi
-* [ ] Business
+  
 * 
 
 ## 🤝 Contributing
