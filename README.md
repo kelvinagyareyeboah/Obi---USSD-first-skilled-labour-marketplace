@@ -1,8 +1,7 @@
 t 
 ```bash
 
-7. 
-## 🔑 Environment Variables
+ronment Variables
 
 Create a `.env` file based on `.env.example`.
 
