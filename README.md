@@ -2,12 +2,11 @@
 * 
 
 ## 🤝 
-1. Fork the repoitory
+1. Fork the repoi
 2. Create a 
 
 4. 
-5. Commit your changes
-
+5. Commit 
 ```bash
 git commit -m "feat: add artisan matching"
 ```
