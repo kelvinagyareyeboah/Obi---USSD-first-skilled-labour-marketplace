@@ -1,7 +1,6 @@
 t 
 ```bash
-git eat: 
-6
+
 
 ```bash
 git push origin feature/my-feature
