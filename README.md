@@ -4,9 +4,8 @@ ud detection
 * [ 
 * [ 
 * ching algori
-* [ ] Business accounts
-
-* [ ] Optional web/mobile interfaces
+* [ ] Business
+* ile interfaces
 
 ---
 
