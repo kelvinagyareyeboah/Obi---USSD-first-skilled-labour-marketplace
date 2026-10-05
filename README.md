@@ -1,7 +1,7 @@
 
 5. Commit 
 ```bash
-git commit -m "feat: add artisan matching"
+git eat: add artisan matching"
 ```
 
 6. Push your branch
