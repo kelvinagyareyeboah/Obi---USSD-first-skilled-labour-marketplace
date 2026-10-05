@@ -6,8 +6,8 @@
 2. Create a feature brnc
 git checkout e/my-feature
 
-3. Mahanges
-4. Run tests
+
+4. Run te
 
 ```bash
 npm test
