@@ -1,9 +1,7 @@
 
 5. Commit 
 ```bash
-git eat: add artisan matching"
-```
-
+git eat: 
 6. Push your branch
 
 ```bash
