@@ -1,7 +1,5 @@
 
-* tifications
-
-* [ 
+* tifica
 * [ 
 * ching algori
 * [ ] Business
