@@ -1,5 +1,4 @@
 
-1. Fork the
 4. 
 5. Commit 
 ```bash
