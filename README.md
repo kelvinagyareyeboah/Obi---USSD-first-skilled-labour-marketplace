@@ -5,7 +5,7 @@ ud detection
 * [ 
 * ching algori
 * [ ] Business accounts
-* rkflows
+
 * [ ] Optional web/mobile interfaces
 
 ---
