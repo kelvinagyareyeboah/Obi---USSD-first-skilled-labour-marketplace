@@ -5,9 +5,7 @@ ud detection
 * [ 
 * ching algori
 * [ ] Business
-* ile interfaces
-
----
+* 
 
 ## 🤝 Contributing
 
