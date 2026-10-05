@@ -3,9 +3,7 @@
 
 ## 🤝 
 1. Fork the repository
-2. Create a feature branch
-
-```bash
+2. Create a feature branc
 git checkout -b feature/my-feature
 ```
 
