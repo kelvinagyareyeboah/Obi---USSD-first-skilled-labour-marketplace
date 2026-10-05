@@ -2,9 +2,7 @@ t
 ```bash
 
 
-```bash
-git push origin feature/my-feature
-```
+
 
 7. Open a Pull Request
 
