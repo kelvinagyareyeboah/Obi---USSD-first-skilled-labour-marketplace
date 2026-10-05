@@ -1,7 +1,7 @@
 t 
 ```bash
 git eat: 
-6. Push your branch
+6. Pusanch
 
 ```bash
 git push origin feature/my-feature
