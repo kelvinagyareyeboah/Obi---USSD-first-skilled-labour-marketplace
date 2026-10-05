@@ -1,7 +1,7 @@
 ud detection
 * tifications
 
-* [ ] More districts
+* [ 
 * [ 
 * ching algorithms
 * [ ] Business accounts
