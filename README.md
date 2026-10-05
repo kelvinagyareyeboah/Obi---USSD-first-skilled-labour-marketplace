@@ -2,9 +2,9 @@
 * 
 
 ## 🤝 
-1. Fork the repository
+1. Fork the repoitory
 2. Create a feature brnc
-git checkout e/my-feature
+git eature
 
 
 4. Run te
