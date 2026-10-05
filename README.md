@@ -3,10 +3,10 @@
 
 ## 🤝 
 1. Fork the repository
-2. Create a feature branc
+2. Create a feature brnc
 git checkout e/my-feature
 
-3. Make your changes
+3. Mahanges
 4. Run tests
 
 ```bash
