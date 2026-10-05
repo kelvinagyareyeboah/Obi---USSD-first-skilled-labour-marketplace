@@ -3,9 +3,9 @@ ud detection
 
 * [ 
 * [ 
-* ching algorithms
+* ching algori
 * [ ] Business accounts
-* [ ] Repeat-service workflows
+* rkflows
 * [ ] Optional web/mobile interfaces
 
 ---
