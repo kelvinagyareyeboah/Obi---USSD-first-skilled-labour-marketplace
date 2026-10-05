@@ -1,7 +1,4 @@
 
-* 
-
-## 🤝 
 1. Fork the repoi
 2. Create a 
 
