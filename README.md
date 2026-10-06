@@ -5,9 +5,7 @@ S
 S
 
 **Never commit secrets or production cr
-## 📜 License
-
-This project is currently proprietary unless otherw
+##This project is currently proprietary unless otherw
 ---
 
 ## 
