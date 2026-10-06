@@ -4,7 +4,6 @@ Create a `.env` file based on
 **Never commit secrets or production cr
 ##This project is currently proprietary unless othe> **Obi exists to make trusted skilled services accessible to anyone with a phone.**
 
-From a leaking tap in Accra to a tailor in Kumasi, a carpenter in Tamale in Tema — **Obi makes finding trusted help as simple as dialing a code.**
-
+From a leaking tap in Accra to a tailor in Kumasi, a carpenter in Tamale in Tema — **Obi makes finding trusted help as simple as dial
 **No app. No internet. No smartphone. Just Obi. 🇬🇭**
 
