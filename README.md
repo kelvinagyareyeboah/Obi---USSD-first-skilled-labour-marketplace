@@ -1,4 +1,4 @@
 t 
 
-Create a `.env` file b
+Create a `.env`
 **Never commit secrets oFrom a l
