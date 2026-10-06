@@ -1,9 +1,6 @@
 t 
 
-Create a `.env` file based on `.env.exa
-S
-S
-
+Create a `.env` file based on
 **Never commit secrets or production cr
 ##This project is currently proprietary unless otherw
 ---
