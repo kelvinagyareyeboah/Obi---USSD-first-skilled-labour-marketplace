@@ -4,10 +4,7 @@ Create a `.env` file based on `.env.exa
 S
 S
 
-**Never commit secrets or production crGit.**
-
----
-
+**Never commit secrets or production cr
 ## 📜 License
 
 This project is currently proprietary unless otherwise specified.
