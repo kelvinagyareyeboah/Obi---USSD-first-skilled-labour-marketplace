@@ -3,4 +3,4 @@ t
 Create a `.env` file based on
 **Never commit secrets or produ
 ##This project is currently proprietary> **Obi existse trusted skilled services accessible to anyone with a 
-From a leaking tap in Accra to a tailor in Kumasi, a carpenter in Tamale in Te makes finding trusted help as simple as dial
+From a leaking tap in Accra to a tailor in Kumasi, a carpenter in Tamale in Te makes finding trusted help as simple
