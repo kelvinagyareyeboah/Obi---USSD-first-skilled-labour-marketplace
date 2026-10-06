@@ -4,8 +4,6 @@ Create a `.env` file based on `.env.example`.
 
 
 DA
-MOOLRE_WE
-USSD_SERVICE_CODE=
 
 S
 S
