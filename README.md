@@ -3,7 +3,7 @@ t
 Create a `.env` file based on `.env.example`.
 
 
-DAMOOLRE_SECRET=
+DA
 MOOLRE_WE
 USSD_SERVICE_CODE=
 
