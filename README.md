@@ -8,8 +8,7 @@ MOOLRE_WE
 USSD_SERVICE_CODE=
 
 S
-SMS_SENDER_ID=
-```
+S
 
 **Never commit secrets or production credentials to Git.**
 
