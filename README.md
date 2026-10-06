@@ -1,10 +1,6 @@
 t 
 
-Create a `.env` file based on `.env.example`.
-
-
-DA
-
+Create a `.env` file based on `.env.exa
 S
 S
 
