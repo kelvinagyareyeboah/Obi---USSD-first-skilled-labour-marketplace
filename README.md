@@ -3,10 +3,7 @@ t
 Create a `.env` file based on `.env.example`.
 
 
-DATABASE_URL=
-
-MOO
-MOOLRE_SECRET=
+DAMOOLRE_SECRET=
 MOOLRE_WEBHOOK_SECRET=
 
 USSD_SERVICE_CODE=
