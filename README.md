@@ -3,7 +3,7 @@ t
 Create a `.env` file based on `.env.example`.
 
 ```env
-PORT=3000
+P
 
 DATABASE_URL=
 
