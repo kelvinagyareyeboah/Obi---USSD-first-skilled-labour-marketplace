@@ -1,4 +1,4 @@
 t 
 
 Create a `.env`
-**Never commit secrets oFr
+**Never commit sec
