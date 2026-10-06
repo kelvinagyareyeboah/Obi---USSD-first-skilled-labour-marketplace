@@ -2,8 +2,6 @@ t
 
 Create a `.env` file based on `.env.example`.
 
-```env
-P
 
 DATABASE_URL=
 
