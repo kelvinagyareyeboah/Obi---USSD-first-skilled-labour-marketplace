@@ -5,7 +5,7 @@ Create a `.env` file based on `.env.example`.
 
 DATABASE_URL=
 
-MOOLRE_API_KEY=
+MOO
 MOOLRE_SECRET=
 MOOLRE_WEBHOOK_SECRET=
 
