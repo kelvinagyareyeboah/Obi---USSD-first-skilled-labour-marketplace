@@ -4,8 +4,7 @@ Create a `.env` file based on `.env.example`.
 
 
 DAMOOLRE_SECRET=
-MOOLRE_WEBHOOK_SECRET=
-
+MOOLRE_WE
 USSD_SERVICE_CODE=
 
 SMS_API_KEY=
