@@ -7,8 +7,7 @@ S
 **Never commit secrets or production cr
 ## 📜 License
 
-This project is currently proprietary unless otherwise specified.
-
+This project is currently proprietary unless otherw
 ---
 
 ## 
