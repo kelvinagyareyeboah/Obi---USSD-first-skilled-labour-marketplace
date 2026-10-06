@@ -4,7 +4,7 @@ Create a `.env` file based on `.env.exa
 S
 S
 
-**Never commit secrets or production credentials to Git.**
+**Never commit secrets or production crGit.**
 
 ---
 
