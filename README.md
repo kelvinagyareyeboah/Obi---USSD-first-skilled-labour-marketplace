@@ -1,4 +1,4 @@
 t 
 
-Create a `.env`
+Create a 
 **Never commit sec
